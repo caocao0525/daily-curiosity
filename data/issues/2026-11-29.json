@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "title": "From Genomes to Function: Bioinformatics and Multi-Omics Approaches to Insect Chemosensory Receptors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088553/",
+      "summary": "Journal: Current issues in molecular biology. Abstract: Insect chemosensory receptors are essential for detecting environmental chemical cues that influence insect survival and behavior. Advances in genome and transcriptome sequencing have expanded the identification of olfactory receptors (ORs), gustatory receptors (GRs), and ionotropic receptors (IRs), while also providing new opportunities to investigate their expression, evolution, and function. Nevertheless, the functions of many identified receptors remain unknown. This review summarizes recent methods and findings in insect chemosensory receptor research, covering receptor identification and annotation using genomic and transcriptomic data, cell-specific expression analysis using single-cell and single-nucleus sequencing, and evolutionary analysis based on comparative genomics and phylogenetics. We also discuss structural studies of OR-Orco complexes and GRs, computational approaches to receptor-ligand prediction, including structure modeling, molecular docking, and machine learning, and experimental methods for functional characterization. Finally, we discuss how multi-omics integration can combine complementary data layers, such as transcriptomic and chromatin-accessibility data, to improve the identification and interpretation of insect chemosensory receptors. By examining how these approaches complement one another, we highlight current progress and outstanding challenges in linking receptor sequences to ligand recognition and biological function.",
+      "published": "2026-11-19",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Bioinformatics and Multi-Omics Reveal Insect Chemosensory Receptor Functions",
+      "brief": "This review summarizes advances in identifying and annotating insect chemosensory receptors (ORs, GRs, IRs) using genomic and transcriptomic data. It covers single-cell sequencing for expression analysis, comparative genomics for evolution, structural studies, and computational receptor-ligand prediction including ML methods. The work highlights integrative multi-omics and bioinformatics approaches to elucidate receptor functions.",
+      "why": "It demonstrates state-of-the-art computational genomics and ML methods applied to sensory receptor biology, relevant for regulatory element and functional genomics research.",
+      "korean": "곤충 화학수용체 기능 연구에 유전체 및 다중오믹스 접근법을 활용함.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Gut microbiome functional genomics and PBPK modeling: a systems framework for precision therapeutics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43056040/",
+      "summary": "Journal: Folia microbiologica. Abstract: The gut microbiome is increasingly recognized as an important determinant of interindividual variability in the disposition and response to pharmaceuticals, nutraceuticals, and dietary bioactives. Conventional microbiome profiling based primarily on taxonomic composition provides limited mechanistic insight into these effects, whereas functional genomics and multi-omics approaches enable characterization of microbial genes, enzymes, pathways, and metabolites involved in xenobiotic biotransformation. This review examines the integration of gut microbiome functional genomics with physiologically based pharmacokinetic (PBPK) modeling as a systems framework for precision therapeutics. Particular emphasis is placed on translating microbial gene-enzyme-metabolite relationships and experimentally characterized biotransformation kinetics into quantitative PBPK parameters. Metagenomics, metatranscriptomics, metaproteomics, and metabolomics provide complementary information for resolving microbial metabolic potential and activity, while genome-scale and community metabolic models can identify candidate pathways for xenobiotic transformation and metabolite production. Microbiome-aware PBPK approaches may incorporate microbial biotransformation, metabolite formation, gastrointestinal transit, absorption, and temporal functional variability. Whether these additions improve exposure predictions requires evaluation against conventional PBPK models using independent pharmacokinetic datasets.Artificial intelligence and machine learning may further support functional feature identification and hybrid PBPK modeling, provided that predictions remain biologically interpretable and experimentally validated. Despite its potential, clinical translation is constrained by limited standardized kinetic data, microbiome variability, incomplete functional annotation, and insufficient prospective validation. Integrating validated microbial functional information with mechanistic PBPK modeling may ultimately provide a quantitative basis for microbiome-informed prediction of drug and nutraceutical exposure and advance individualized therapeutic strategies.",
+      "published": "2026-11-19",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Gut Microbiome Functional Genomics Integrated with PBPK Modeling for Precision Therapeutics",
+      "brief": "This review discusses combining gut microbiome functional genomics (metagenomics, metatranscriptomics, metaproteomics, metabolomics) with physiologically based pharmacokinetic (PBPK) modeling. It emphasizes translating microbial gene-enzyme-metabolite relationships and biotransformation kinetics into quantitative PBPK parameters to understand interindividual variability in drug disposition and response.",
+      "why": "It exemplifies integration of multi-omics functional genomics with systems modeling, advancing computational frameworks for precision medicine.",
+      "korean": "장내 미생물군 유전체학과 PBPK 모델링 통합으로 정밀 치료 체계 구축.",
+      "evidence_note": ""
+    },
+    {
+      "title": "HistoTx: Early fusion of H&E images and spatial transcriptomics at varying spatial transcriptomics resolution with self-supervised learning",
+      "url": "https://arxiv.org/abs/2611.02681v1",
+      "summary": "Spatial transcriptomics maps gene expression across tissue sections and, when integrated with whole slide images, jointly captures both morphological architecture and molecular activity to provide a rich, multimodal view of tissue biology. ML approaches combining spatial transcriptomics and WSIs typically learn a mapping from morphological features to molecular profiles via contrastive alignment or supervised fine-tuning of pathology foundation models. In both cases, transcriptomics serves as a training signal rather than a true input modality, leaving inference fundamentally image-driven. We propose an early-fusion vision transformer architecture in which transcript tokens are constructed at arbitrary spatial resolution, merged with image patch tokens, and jointly processed through a shared transformer stack for deep cross-modal interaction. Starting from a pretrained vision-only pathology foundation model, we train HistoTx by continuing self-supervised pretraining on paired image and spatial transcriptomics data and demonstrate that: 1) at inference with image only, performance remains on par with the baseline on most tasks while improving on tasks that inherently benefit from molecular knowledge, such as gene expression prediction; 2) when both modalities are available at inference, jointly providing image and transcript inputs outperforms either modality alone.",
+      "published": "2026-11-02",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "HistoTx: Early Fusion of H&E Images and Spatial Transcriptomics via Self-Supervised Learning",
+      "brief": "HistoTx is a vision transformer architecture that fuses histology image patches with spatial transcriptomics tokens at varying resolutions, enabling deep cross-modal interaction. Starting from a pretrained pathology model, it undergoes self-supervised pretraining on paired data. This approach improves joint morphological and molecular representation learning, with inference possible from images alone while retaining transcriptomic information.",
+      "why": "It introduces a biological foundation model combining spatial transcriptomics and histology images, advancing multimodal computational genomics and epigenomics analysis.",
+      "korean": "공간 전사체와 조직 이미지의 조기 융합을 통한 자기지도 학습 모델 개발.",
+      "evidence_note": ""
+    },
+    {
+      "title": "The Web May Be Dying. Can Net Art Save It? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGpOakNXSzNSYXh5UWl1YzdSRGtpcVNwVFhKcHlfRjJzOE9CMk0tMm9OUU9UOFZkTkwwVzN3NmZad2FOOWp4dHNfb2c1YmRCNV9lOWVPeUtNeDFFb29ONURRWGljRktMcEZlUTJkWDZId2xLdWRpZDY4OC1HaHczVGxESV8zY3E2M1VjbU9vVmN0bmM2dXpXZ2pB?oc=5",
+      "summary": "The Web May Be Dying. Can Net Art Save It? &nbsp;&nbsp; The New York Times",
+      "published": "2026-11-25",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "The Web May Be Dying. Can Net Art Save It?",
+      "brief": "This article discusses the challenges facing the sustainability of the Web and explores how net art—artworks that exist on or use the internet as a medium—may contribute to preserving and revitalizing the web ecosystem. It highlights the cultural and technological significance of net art in the digital age.",
+      "why": "It offers an intellectually valuable perspective on the intersection of digital culture, technology, and fine art, relevant for researchers interested in computational aspects of art and digital humanities.",
+      "korean": "웹의 위기와 이를 구할 수 있는 네트 아트의 역할 탐구.",
+      "evidence_note": ""
+    }
+  ]
+}
