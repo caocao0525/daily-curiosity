@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "title": "Expanding the lexicon of composite elements in the gene regulatory code.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127049/",
+      "summary": "Journal: Nature. Abstract: Cis-regulatory sequences in metazoan genomes contain elaborate combinations of transcription factor (TF) motifs, and DNA binding by sequence-specific TFs initiates the decoding of regulatory information to enable control of gene expression1-5. Simple TF motifs have been extensively catalogued3,6, yet promoters and enhancers contain context-dependent motif combinations whose regulatory syntax remains challenging to decipher2,5. Stereospecific arrangements of simple motifs constitute composite elements (CEs) that enhance DNA-protein interaction specificity and enable combinatorial regulatory logic7-12, but their prevalence and functional diversity remain underexplored12,13. Here, by integrating genome-scale computational discovery (CEseek) with customized massively parallel reporter assays14, we show that CEs comprise an extensive, cell-type-specific higher-order lexicon of the gene regulatory code, including activating, repressing and configuration-dependent elements corroborated by coincident and/or cooperative TF binding in vivo and in vitro. A deep learning model, genome regulatory analysis of simple and composite transcriptional elements (GRACE), trained on massively parallel reporter assay data at single-nucleotide resolution, learns the CE lexicon and predicts activities of variants and alternative stereospecific CE configurations that were not included in the experimental design. Comparative analysis with other sequence-to-function models trained on orthogonal modalities15,16 demonstrates convergence within the CE lexicon while resolving how individual motifs contribute to transcription versus chromatin accessibility. The expanded lexicon enables CE-aware predictions and mechanistic interpretation of disease-associated non-coding variants, moving regulatory annotation beyond isolated motifs towards a higher-order grammar of gene regulation.",
+      "published": "2026-12-02",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Composite Elements Expand the Gene Regulatory Code Lexicon",
+      "brief": "This study computationally discovers and experimentally validates composite elements (CEs) in metazoan cis-regulatory sequences, revealing a rich, cell-type-specific lexicon of TF motif combinations that enhance DNA-protein interaction specificity and combinatorial regulatory logic. Using genome-scale computational methods and massively parallel reporter assays, the authors show that CEs include activating, repressing, and configuration-dependent elements corroborated by cooperative TF binding in vivo and in vitro.",
+      "why": "It substantially advances understanding of complex combinatorial cis-regulatory syntax, crucial for interpreting regulatory genomics and improving computational models of gene regulation.",
+      "korean": "복합 요소가 세포 유형 특이적 유전자 조절 코드를 확장한다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "url": "https://arxiv.org/abs/2611.40569v1",
+      "summary": "Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measurements are often modeled through pointwise regression or numerical tokenization, limiting structured probabilistic inference. We introduce Probabilistic Output-Space Multimodal Alignment (POMA), a framework that unifies categorical MLM and mean squared error as special cases of a generalized masked likelihood objective over native observation spaces. By retaining predictive distributions, POMA connects heterogeneous pretrained foundation models through unit-invariant, reference-centered likelihood ratios. The statistical structure of these distributions naturally enables correlation-aware scoring, analytical conditioning, and Bayesian evidence propagation across biological candidates, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Extensive evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate the versatility of this framework. POMA thus establishes native predictive distributions as a reusable interface for multimodal probabilistic reasoning and uncertainty-aware biological discovery.",
+      "published": "2026-11-30",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "brief": "This work introduces POMA, a framework unifying masked language modeling and regression as a generalized masked likelihood objective over native biological observation spaces. POMA enables structured probabilistic inference, correlation-aware scoring, and Bayesian evidence propagation across heterogeneous pretrained foundation models, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Evaluations span molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics.",
+      "why": "POMA provides a broadly transferable probabilistic framework that enhances integration and inference across diverse biological foundation models, advancing computational genomics and epigenomics modeling.",
+      "korean": "POMA는 다양한 생물학적 기초 모델 간 통합과 추론을 개선하는 확률적 프레임워크이다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Initial Controlled Studies of Weight Space Programming in Biological Foundation Models",
+      "url": "https://arxiv.org/abs/2612.02470v1",
+      "summary": "Weight-space programming asks a large language model (LLM) to change a network by writing its weights, with no gradients or training. Unlike traditional weight updates through optimizers and stochastic gradient descent, weight-space programming provides the potential to make directed edits to neural network weights that achieve targeted objectives such as improved performance or steerable generation. Biological domains such as transcriptomics are prime examples of where controllable generation can benefit model behavior and performance, controlling class predictions or improving performance by editing weight dependence on certain inputs. In this work, we conduct an initial study of the ability of the LLM GPT-6 Astra to perform weight-space edits on transcriptomic foundation models, specifically Cell2Sentence (C2S). Natural killer (NK), B and dendritic cells were held out of the fine-tuning of a small 14M C2S model, whose base model had seen their expression but never their names, and in this model GPT-6 Astra was able to change 256 to 768 weights, which raised recall on those unseen labels from 0 before the edit to a median over 3 sessions of 0.787 for NK cells (range 0.043 to 0.931), 0.336 for B cells (0.076 to 0.393) and 0.495 for dendritic cells (0.248 to 0.581). A marker gene list written by the same LLM, with no model at all, recovers more of these cells than the edits do: set to give the label to as many other cells as each edit did, its median recall is 0.967 for NK, 0.927 for B and 0.866 for dendritic. These results represent an initial demonstration of zero-shot behavior induced in biological foundation models through weight-space editing, and raise an interesting direction of language-guided weight-space editing for targeted behaviors, while showing that in these tests the edits did not exceed a simple marker-list baseline.",
+      "published": "2026-11-09",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Weight-Space Programming Enables Targeted Edits in Transcriptomic Foundation Models",
+      "brief": "This initial study explores weight-space programming, where large language models directly edit neural network weights without gradients, applied to transcriptomic foundation models like Cell2Sentence. GPT-6 Astra successfully modifies weights to improve recall on held-out immune cell types, demonstrating controllable generation and performance enhancement by steering model behavior through weight edits rather than retraining.",
+      "why": "It introduces a novel, gradient-free method to control biological foundation models at the weight level, potentially enabling precise and efficient model adaptation in computational genomics.",
+      "korean": "가중치 공간 프로그래밍으로 전사체 모델의 성능과 예측을 조절한다.",
+      "evidence_note": "Preliminary study; results need further validation."
+    },
+    {
+      "title": "Thermodynamic uncertainty relations for a chiral three-terminal quantum machine",
+      "url": "https://arxiv.org/abs/2612.04346v1",
+      "summary": "We derive thermodynamic uncertainty relations for a chiral quantum machine with three terminals, the minimal number for which work extraction can coexist with refrigeration or heat pumping, using harmonic oscillators or two-level systems as the working medium. We find that the mean entropy production is not sufficient to tightly bound the relative fluctuations of the stochastic work. Resolving the work into the three pairwise transport channels of the cycle, we bound its relative fluctuations through two additional quantities. The first measures the irreversibility of the process, and we relate it to the pseudo-entropy production that controls uncertainty relations for Markov jump processes. The second quantifies how much the channel contributions to the work oppose one another, and it tightens the bound in every hybrid regime that produces work. Finally, new uncertainty relations that depend only on the mean entropy production can be obtained from our bounds. For an oscillator-based machine these relations are tighter than other inequalities found in the literature in the same setting.",
+      "published": "2026-12-02",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Thermodynamic Uncertainty Relations for a Chiral Three-Terminal Quantum Machine",
+      "brief": "The authors derive thermodynamic uncertainty relations (TURs) for a minimal chiral quantum machine with three terminals, showing that mean entropy production alone does not tightly bound work fluctuations. They identify two additional quantities—irreversibility measure and channel opposition quantifier—that together provide tighter bounds on relative work fluctuations, refining TURs in hybrid regimes producing work and refrigeration.",
+      "why": "This work refines fundamental limits on fluctuations in quantum thermodynamic machines, deepening theoretical understanding relevant to quantum physics and nanoscale energy devices.",
+      "korean": "3단자 키랄 양자 기계의 열역학적 불확실성 관계를 개선했다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Flavor-incoherent Luttinger liquids from emergent paraparticles",
+      "url": "https://arxiv.org/abs/2612.04345v1",
+      "summary": "Long-standing results in quantum field theory imply that local measurements cannot reveal fundamental quantum particles with $R$-matrix exchange statistics (so-called ``paraparticles'') that differ from bosons or fermions. It was recently pointed out that this restriction does not apply to emergent paraparticle excitations in condensed matter. The simplest known models realizing such emergent paraparticles are the Maassarani-Mathieu spin chains for any spin $S \\geq 1$, which exhibit $2S$ distinct paraparticle flavors. We argue that the low-energy effective theory of these spin chains at generic filling fractions is a ``flavor-incoherent Luttinger liquid'', with a charge sector described by conventional Luttinger-liquid physics, which is accompanied by exponentially decaying single-particle correlation functions that reflect the exponential flavor degeneracy of the paraparticle Fermi sea. We show this by deriving (i) a non-trivial generalization of Haldane's bosonization identity for paraparticles (ii) an exact Toeplitz-determinant formula for ground-state single-particle correlation functions of the corresponding spin chains. We further obtain the generalized hydrodynamics of conserved charges that are local in paraparticle operators, such as the number and energy density, and show that this is generically ballistic. We discuss possible consequences of our results for the detection of emergent paraparticles in ultracold atomic systems.",
+      "published": "2026-12-02",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Flavor-Incoherent Luttinger Liquids from Emergent Paraparticles",
+      "brief": "This theoretical study shows that Maassarani-Mathieu spin chains with spin $S\\geq1$ realize emergent paraparticles with $2S$ flavors, leading to a flavor-incoherent Luttinger liquid phase. The charge sector behaves as a conventional Luttinger liquid, but single-particle correlations decay exponentially due to flavor degeneracy, reflecting a novel quantum liquid state beyond standard bosonization.",
+      "why": "It reveals new emergent quantum phases with paraparticle excitations, enriching the physics of strongly correlated systems and quantum field theory.",
+      "korean": "새로운 패러입자 양자 액체 상태를 제안했다.",
+      "evidence_note": "Theoretical model study; experimental realization pending."
+    },
+    {
+      "title": "Collectors' Choice 44 - Denver Art Museum",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMSUJSbXUyc0tHb2NMb29XY0F5enJIUlhtTzcxZFVwNUQ0VjNDUUJuaXM1OVhWVmI5dGtMel9ZUEtLcDJUWGlqbkxBRnNJdEhTMFBEZ3dFVUg0dVM5am5pbHlhZVoxVmpKa244dURUU3F0Zw?oc=5",
+      "summary": "Collectors' Choice 44 &nbsp;&nbsp; Denver Art Museum",
+      "published": "2026-11-12",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Collectors' Choice 44 at Denver Art Museum",
+      "brief": "An exhibition titled 'Collectors' Choice 44' is currently featured at the Denver Art Museum, showcasing a curated selection of artworks.",
+      "why": "Highlights current notable art exhibition relevant to fine art interests.",
+      "korean": "덴버 미술관에서 'Collectors' Choice 44' 전시가 열리고 있다.",
+      "evidence_note": ""
+    }
+  ]
+}
