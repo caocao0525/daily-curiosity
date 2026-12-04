@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK(+) Macrophages as a Potential Therapeutic Target.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128208/",
+      "summary": "Journal: Advanced science (Weinheim, Baden-Wurttemberg, Germany). Abstract: Gastric cancer (GC) exhibits high heterogeneity that complicates patient stratification and treatment strategy. In this study, we developed POST (Precision Oncology guided by Single-cell Techniques), a multimodal framework integrating single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, and H&E pathological image to link patient stratification with therapeutic target prioritization. Leveraging the diagnostic counterpart of POST, patients are stratified into low-risk (LR) and high-risk (HR) subgroups by gene expression profiles, with distinct survival outcomes. The HR group has low sensitivity to chemotherapy/immunotherapy, with its tumor microenvironment displaying immunosuppressive features. MERTK+ macrophages were found enriched in HR tumors. Spatial analyses showed their proximity to dendritic cells (DCs), and consistent with reduced expression of antigen presentation-related molecules in dendritic cells in vitro. In patient-derived organoids retaining immune components, MERTK inhibition reduced cell viability both alone and in combination with chemotherapy or PD-1 blockade. An H&E-based deep learning classifier inferred transcriptome-defined POST subtypes, providing a potential route to pathology-based stratification. Together, POST extends established MERTK immunobiology to GC by connecting multimodal stratification, organoid combination-treatment evidence, and digital pathology. Our study demonstrates the potential utility of POST as a precision therapy tool for patient stratification and highlights MERTK+ macrophage as a potential therapeutic target in GC.",
+      "published": "2026-12-03",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Multimodal data integration stratifies gastric cancer and identifies MERTK+ macrophages as therapeutic targets",
+      "brief": "This study developed POST, a multimodal framework integrating single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, and H&E pathology images to stratify gastric cancer patients into low- and high-risk groups with distinct survival and therapeutic sensitivities. The high-risk group showed immunosuppressive tumor microenvironments enriched in MERTK+ macrophages, which spatially interact with dendritic cells and reduce antigen presentation. Inhibiting MERTK in patient-derived organoids decreased cell viability, highlighting MERTK+ macrophages as potential therapeutic targets.",
+      "why": "It demonstrates a powerful integrative approach linking multi-omics and imaging data to stratify cancer patients and prioritize immunosuppressive macrophages as actionable targets, advancing computational genomics in tumor microenvironment analysis.",
+      "korean": "다중 오믹스와 병리 이미지를 통합해 위암 환자를 분류하고 MERTK+ 대식세포를 치료 표적으로 제시함.",
+      "evidence_note": ""
+    },
+    {
+      "title": "A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42983086/",
+      "summary": "Journal: Nature. Abstract: Cancer cells show highly heterogeneous and plastic states in glioblastoma, an incurable brain tumour1-5. However, how these malignant states arise and whether they follow defined cellular trajectories across tumours is poorly understood. Here we generated a deep single-cell and spatial multi-omic atlas of human glioblastoma that pairs transcriptomic, epigenomic and genomic profiling of 12 tumours across many regions. We identify that glioblastoma heterogeneity is driven by spatially patterned transitions of cancer cells from developmental-like states towards those defined by a glial injury response and hypoxia. This cellular trajectory regionalizes tumours into distinct tissue microenvironments and manifests in a molecularly conserved manner across tumours as well as genetically distinct tumour subclones. Consistently, using a new deep-learning framework to map cancer cell states jointly with clones in situ, we show that tumour subclones are finely spatially intermixed through glioblastoma tissue microenvironments. We validate this cellular trajectory by using somatic mutation-based hierarchies in vivo and an experimental patient-derived organoid model ex vivo. Finally, we show that this cancer cell trajectory is intimately linked to myeloid heterogeneity and unfolds across regionalized myeloid signalling environments. Our findings define a stereotyped trajectory of cancer cells in glioblastoma and unify glioblastoma tumour heterogeneity into a tractable cellular and tissue framework.",
+      "published": "2026-11-04",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity revealed by single-cell multi-omics and deep learning",
+      "brief": "Using deep single-cell and spatial multi-omic profiling of 12 glioblastoma tumors, the study identified spatially patterned transitions of cancer cells from developmental-like states to glial injury response and hypoxia states, defining a conserved cellular trajectory across tumors and subclones. A novel deep-learning framework mapped cancer cell states and clones in situ, revealing fine spatial intermixing of subclones within tumor microenvironments. This trajectory explains glioblastoma heterogeneity and plasticity.",
+      "why": "It provides a rigorous multi-omic and computational framework to dissect spatial and clonal heterogeneity in glioblastoma, informing tumor biology and potential therapeutic targeting.",
+      "korean": "다중 오믹스와 딥러닝으로 교모세포종 내 암세포의 공간-시간적 상태 변화를 규명함.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "url": "https://arxiv.org/abs/2612.02356v1",
+      "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.",
+      "published": "2026-12-01",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Sage-Med-Harness: scalable framework for building medical AI agents with co-evolving component ecosystem",
+      "brief": "Sage-Med-Harness is an open framework that constructs medical AI agents on demand by pairing a unified ecosystem of over 10,000 audited medical components with a co-evolving harness composer. The system assembles candidate agents for diverse biomedical tasks, evaluates trial runs, and iteratively refines configurations for reuse. It was applied across five case studies including cancer target prioritization and viral genomics, enabling scalable and safe deployment of medical AI agents.",
+      "why": "It advances biological foundation models by systematizing scalable, safe assembly and evaluation of medical AI agents across diverse biomedical domains.",
+      "korean": "의료 AI 에이전트를 위한 대규모 구성요소 생태계와 자동 조합 프레임워크를 제시함.",
+      "evidence_note": "Preprint; practical impact depends on further validation."
+    },
+    {
+      "title": "Milwaukee Art Museum puts its Monet where its mouth is for the World Series - WPR",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqREFNZTR3cGJjYkFkbkI2dG1YelRvT0JZZTN3a3V3T0tuNXI1Z29mUTUyLXo0VkZQbG1TZUpoSlpRbDI0LVg1QjZTRmw2Q0toSlVoemtzSnBwNXl0cE04OTRwMThPM2M5aVBKeTl3SE1kZmVpdndr?oc=5",
+      "summary": "Milwaukee Art Museum puts its Monet where its mouth is for the World Series &nbsp;&nbsp; WPR",
+      "published": "2026-10-27",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Milwaukee Art Museum highlights Monet for World Series",
+      "brief": "The Milwaukee Art Museum featured works by Claude Monet in connection with the World Series, integrating fine art with a major sporting event to engage broader audiences.",
+      "why": "This story exemplifies the intersection of fine art and popular culture, illustrating how museums leverage major events to increase public engagement.",
+      "korean": "밀워키 미술관이 월드시리즈와 연계해 모네 작품을 선보임.",
+      "evidence_note": "News snippet; cultural interest."
+    },
+    {
+      "title": "The Best Art Exhibitions of 2026: History on Dazzling Display - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnV0a01yZ3prVktFNl8wUlVyajQ1Q0dvdTVaR212ZHBiWjFfelVGNW54NHVLQzRRc0Z5SURBMkFaMTlEQWJNNE5RX3V5OElod1FKYnZld3B4QkRHdVNuR2NVMmVUT0lWVjhjWEJJcE56U1BmRnpGSDNyWTRIemVVWi1YM0s0MnBRUE9DclVhYUNGdklDVDRqNFkwMjRfN01uNGRrYkxOTmNnTzEwQ3hvaw?oc=5",
+      "summary": "The Best Art Exhibitions of 2026: History on Dazzling Display &nbsp;&nbsp; WSJ",
+      "published": "2026-12-02",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "The Best Art Exhibitions of 2026 showcase dazzling historical displays",
+      "brief": "A curated list of standout art exhibitions in 2026 highlights historical artworks presented with innovative curation, emphasizing the continuing relevance of art history in contemporary museum programming.",
+      "why": "It reflects ongoing trends in art history and museum studies emphasizing historical narratives and their contemporary resonance.",
+      "korean": "2026년 최고의 미술 전시들이 역사적 작품을 새롭게 선보임.",
+      "evidence_note": "News snippet; broad art history relevance."
+    },
+    {
+      "title": "Herzog & de Meuron completes bluff-informed Memphis Art Museum - Dezeen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVdPVDRtWm54UEVZX1FCdlZ1ZmRVb0p2VEJZbzBNMC1CQUE0emZXVC1FOVpxNVlmbEZQRk56Qklud2poMGVNcWEzYllXYWFKZnJuTm9JQkp2VUtQdU9xQkhTWlVPT2dQd0pIUW9lUkI2alBsVGxUb0p5aFhXN0Y1YjQwYkRuX1VVMm1TaHpR?oc=5",
+      "summary": "Herzog & de Meuron completes bluff-informed Memphis Art Museum &nbsp;&nbsp; Dezeen",
+      "published": "2026-12-02",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Herzog & de Meuron completes bluff-informed Memphis Art Museum",
+      "brief": "The renowned architecture firm Herzog & de Meuron completed the Memphis Art Museum, a design inspired by the local bluff landscape, integrating site-specific environmental and cultural features into the museum's architecture.",
+      "why": "This story illustrates the fusion of fine art and architectural design, relevant to researchers interested in the physical contexts of art presentation.",
+      "korean": "헤르초그 & 드 뫼룬이 멤피스 미술관을 지역 지형에 맞춰 완성함.",
+      "evidence_note": "News snippet; architecture-art interface."
+    }
+  ]
+}
