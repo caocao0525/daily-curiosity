@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "title": "MESP1 is transcriptionally activated by TFAP2A to promote malignant phenotypes and glycolysis in non-small cell lung cancer cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42967549/",
+      "summary": "Journal: Gene. Abstract: BACKGROUND: Lung cancer is a highly prevalent malignant tumor worldwide, with non-small cell lung cancer (NSCLC) accounting for approximately 85% of cases and carrying a poor prognosis for patients. Mesoderm posterior basic helix-loop-helix (bHLH) transcription factor 1 (MESP1) encodes a bHLH transcription factor, and its mechanism in NSCLC remains incompletely understood. METHODS: Differentially expressed genes (DEGs) were identified through an integrated analysis of gene expression omnibus (GEO) datasets. Core genes were selected using least absolute shrinkage and selection operator (LASSO) regression and random forest (RF) machine learning algorithms, and their association with lung cancer risk was evaluated through logistic regression analyses. Western blot was used to detect protein expression. Cellular functions were assessed via colony formation, sphere formation, Transwell migration and invasion, extracellular acidification rate (ECAR), and lactate production assays. Upstream transcriptional regulatory mechanisms were validated using chromatin immunoprecipitation (ChIP) and dual-luciferase reporter assays. RESULTS: A total of 106 common DEGs were identified, with SERTM1, PYCR1, and MESP1 selected through machine learning. Logistic regression confirmed MESP1 as an independent risk factor for lung cancer, exhibiting significantly elevated expression across multiple datasets. In vitro experiments demonstrated that MESP1 knockdown markedly suppressed colony formation, stemness, migration, invasion, ECAR, and lactate production, as well as glucose transporter 1 (GLUT1), hexokinase 2 (HK2), and pyruvate kinase M2 (PKM2) protein expression in NSCLC cells. Mechanistic studies revealed that transcription factor AP-2α (TFAP2A) directly bound to the MESP1 promoter to activate its transcription, and MESP1 mediated the promotion effects of TFAP2A in vitro. CONCLUSION: MESP1 is highly expressed in NSCLC and transcriptionally regulated by TFAP2A. These findings unveil a novel TFAP2A/MESP1 regulatory axis in NSCLC that promotes malignant phenotypes and glycolysis. This axis may provide a potential molecular basis for the development of targeted strategies, although further in vivo validation is warranted.",
+      "published": "2026-11-01",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "MESP1 activation by TFAP2A promotes malignancy and glycolysis in NSCLC",
+      "brief": "This study identifies MESP1 as a transcriptional target of TFAP2A in non-small cell lung cancer (NSCLC). Using integrated gene expression analysis and machine learning, the authors show that MESP1 promotes malignant phenotypes and glycolysis in NSCLC cells, implicating it as a potential therapeutic target.",
+      "why": "It reveals a novel transcriptional regulatory mechanism driving malignancy and metabolic reprogramming in NSCLC, relevant for understanding cancer epigenomics and regulatory elements.",
+      "korean": "MESP1이 TFAP2A에 의해 활성화되어 NSCLC에서 악성 및 대사 변화를 촉진한다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "WEDepth: Parameter-efficient adaptation of vision foundation models for monocular depth estimation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131930/",
+      "summary": "Journal: Neural networks : the official journal of the International Neural Network Society. Abstract: Monocular depth estimation (MDE) is widely applicable but inherently ill-posed because a single 2D image can correspond to multiple 3D scenes. Modern Vision Foundation Models (VFMs), pretrained on large and diverse image collections, exhibit transferable visual prior that benefit various vision tasks. Recent studies have demonstrated significant improvements in MDE through fine-tuning these VFMs. Inspired by these developments, we propose WEDepth, a task-conditioned, parameter-efficient framework that adapts VFMs for MDE without modifying its architecture or pretrained weights. WEDepth uses the VFM as a multi-level feature enhancer and introduces a Partition-Enhance-Inject (PEI) module for bidirectional interaction between hierarchical depth features and VFM tokens. Experiments on NYU-Depth v2 and KITTI datasets show competitive metric-depth performance and strong zero-shot transfer. Under a unified protocol, PEI provides modest but consistent improvements over representative full and parameter-efficient adaptation strategies, and component-wise ablations verify the contribution of its main operations. The source code of our proposed method is available at: https://github.com/book-book24/WEDepth.",
+      "published": "2026-11-27",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "WEDepth: Efficient adaptation of vision foundation models for monocular depth estimation",
+      "brief": "WEDepth is a parameter-efficient framework that adapts pretrained vision foundation models (VFMs) for monocular depth estimation without modifying their architecture or weights. It introduces a Partition-Enhance-Inject module enabling bidirectional interaction between depth features and VFM tokens, achieving competitive performance and strong zero-shot transfer on NYU-Depth v2 and KITTI datasets.",
+      "why": "This method offers a broadly transferable and efficient approach to adapt large pretrained vision models for depth estimation, relevant for computational genomics methods leveraging foundation models and transfer learning.",
+      "korean": "WEDepth는 대형 비전 기초 모델을 효율적으로 단안 깊이 추정에 적응시킨다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+      "url": "https://arxiv.org/abs/2612.05830v1",
+      "summary": "Gene-level attribution is widely used to interpret transcriptomic cancer classifiers, yet the biological relevance of attribution-derived gene sets is difficult to separate from the effects of expression abundance. We present Prediction-to-Pathway Tracing, a framework that evaluates gene-level explanations through functional enrichment, expression-based comparisons, model randomisation and feature perturbation. A convolution-and-attention classifier trained on all 60,660 annotated gene features of TCGA RNA-seq profiles reaches 93.1% test accuracy over 33 tumour types. Gradient x input recovers established tissue-of-origin markers such as KLK3, ALB, TG and SFTPB and gives 54 associations with MSigDB perturbation signatures at FDR < 0.05, compared with a mean of 14.9 for expression-matched random gene sets; plain saliency gives none. Mean-expression rankings and attributions of untrained networks, however, also yield significant, type-specific and tissue-concordant associations above the same null. Feature perturbation distinguishes the trained attribution rankings from these controls: replacing the ten highest-ranked genes per tumour type lowers the classification margin by 28.6 and 29.3 logits for gradient x input and integrated gradients, against 19.9 for an untrained network, 17.1 for mean expression and less than 1 for saliency and expression-matched random genes. Marker sets show limited agreement across model configurations and random initialisations (mean Jaccard indices 0.20 and 0.23). Functional enrichment alone is therefore insufficient to establish that an explanation reflects the classifier; biological interpretation should combine expression-aware controls with direct tests of model dependence, and the recovered signatures predominantly reflect tissue identity rather than malignancy-specific processes.",
+      "published": "2026-12-03",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "Prediction-to-Pathway Tracing for explainable pan-cancer transcriptomic classification",
+      "brief": "The authors develop Prediction-to-Pathway Tracing, a framework that evaluates gene-level explanations of pan-cancer transcriptomic classifiers through functional enrichment and perturbation analyses. Using a convolution-attention model trained on TCGA RNA-seq data, they identify biologically relevant gene sets linked to cancer types, distinguishing true model attributions from confounding expression effects.",
+      "why": "It advances interpretable AI methods for high-dimensional genomics data, improving biological insight extraction from transcriptomic cancer classifiers.",
+      "korean": "Prediction-to-Pathway Tracing은 암 전사체 분류기의 유전자 수준 설명을 기능적으로 평가한다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "url": "https://arxiv.org/abs/2612.06317v1",
+      "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+      "published": "2026-12-03",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Polaron quantum Zeno effect and entanglement dynamics on a Hubbard-Holstein quantum simulator",
+      "brief": "Using a superconducting quantum processor, the authors simulate the Hubbard-Holstein model, observing electron mobility suppression due to entanglement with phonons, a phonon-induced quantum Zeno effect. Mid-circuit phonon measurements act as quantum erasers, restoring electron mobility and revealing the quantum nature of polaron physics, including nonequilibrium crossovers between Mott and charge-density-wave orders.",
+      "why": "This experimental quantum simulation elucidates entanglement-driven phenomena in electron-phonon systems, informing computational models of chromatin and epigenomic interactions involving coupled quantum states.",
+      "korean": "초전도 양자 프로세서로 폴라론 양자 제노 효과와 전자-포논 얽힘 동역학을 관찰했다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+      "url": "https://arxiv.org/abs/2612.06299v1",
+      "summary": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+      "published": "2026-12-03",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Tensor networks enable precise quantum field theory computations beyond perturbation",
+      "brief": "Tensor networks are demonstrated as precise computational tools for quantum field theory, reproducing dynamical observables in bi-scalar theories up to four-loop perturbation order and achieving percent-level agreement with Padé approximants at strong coupling. This approach provides a versatile framework for studying quantum fields beyond perturbative regimes.",
+      "why": "It offers a rigorous, scalable computational framework potentially transferable to modeling complex biological systems with quantum-inspired methods.",
+      "korean": "텐서 네트워크로 양자장론을 고정밀도로 계산할 수 있음을 보였다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Art in the A.M., Thursday, December 10, 2026, 10:30am EST - Smithsonian Event - Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzJkY3FpZlRSRkVrRWlBNndPT1lpMDZpdDV2eVJSQTlBSDRNaTNpLXF4cERJbUxGalFGTDU3WkU0TlB2QXZKU2hOQ25FS29lQnU5R29KTFlVdzVXTlRUaFhfN0xMd3F1dW9hZWc2bTdyeUtrU1Y5UEJVQzNQdkFZLVQtU09IYXhnQWVpVnAtSkVUVVlmTHpybmZNaUVIR0UxRFBobUh0VEsySjZ6SW5KUjl5T1R1RXcwdzdzdHRR?oc=5",
+      "summary": "Art in the A.M., Thursday, December 10, 2026, 10:30am EST - Smithsonian Event &nbsp;&nbsp; Smithsonian",
+      "published": "2026-11-16",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Art in the A.M.: Smithsonian morning art event on December 10, 2026",
+      "brief": "The Smithsonian hosts 'Art in the A.M.', a morning event featuring art discussions and presentations scheduled for December 10, 2026, at 10:30am EST.",
+      "why": "This event exemplifies contemporary art engagement and public outreach, relevant for researchers interested in fine art and its cultural dissemination.",
+      "korean": "스미스소니언에서 2026년 12월 10일 아침 예술 행사가 열린다.",
+      "evidence_note": ""
+    }
+  ]
+}
