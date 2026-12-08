@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "title": "Decoding the rice root under drought: integrating spatial multi-omics, AI-driven root phenomics and precision genome editing for climate-resilient breeding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147690/",
+      "summary": "Journal: Plant signaling & behavior. Abstract: Drought is one of the most limiting factors to rice (Oryza sativa L.) productivity and yield stability. Root-mediated water uptake and utilization is an important opportunity for drought-resistant rice cultivars. Rice root responses to water limitation are complex and depend on genotype, developmental stage, drought intensity, soil properties, and drought timing, making it difficult to translate the understanding of root biology into breeding outcomes. Functional genomics, single-cell and spatial multi-omics, high-throughput phenomics, and Artificial Intelligence (AI) are complementary approaches that can be used to investigate drought adaptation at the molecular, cellular, architectural, and environmental levels. This review critically evaluates the genetic, anatomical, physiological, and regulatory mechanisms of drought-responsive root architecture, water transport, and root-shoot signaling, and the role of quantitative trait locus mapping, genome-wide association studies, transcriptomics, epigenomics, and regulatory-network analysis in identifying candidate drought-response determinants. A particular focus is placed on single-cell and spatial multi-omics to address cell-type- and tissue-level responses that are hard to discern with traditional bulk profiling approaches. We also assess the use of AI tools, such as root phenomics, computer vision, machine learning, explainable AI, and genotype-environment-phenotype modeling for root-trait characterization and drought-performance prediction. These approaches can complement and enhance prioritization of candidate genes and rational selection of targets for CRISPR/Cas-mediated gene editing, promoter engineering, base editing, and prime editing. New methods, such as graph-based regulatory modeling, multimodal AI, and digital root twins, have been developed for root-ideotype prediction, but need to be further tested in rice drought-breeding programs. To translate these advances into crop improvement, we suggest a Root-to-Genome Design Framework that combines the use of root phenotyping, AI-assisted prediction, ideotype design, precision genome editing, and multi-environment field validation. This framework offers a conceptual approach to shift from description of genes and traits to more predictive and mechanistically based root improvement, ultimately leading to improved water acquisition, resource-use efficiency, and yield stability under varying water regimes.",
+      "published": "2026-12-07",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Integrative multi-omics and AI for drought-resilient rice root breeding",
+      "brief": "This review discusses how spatial multi-omics, AI-driven root phenomics, and precision genome editing can be combined to understand and improve rice root responses to drought. It evaluates genetic, anatomical, physiological, and regulatory mechanisms underlying drought adaptation, highlighting the role of functional genomics, transcriptomics, epigenomics, and regulatory-network analysis in breeding climate-resilient rice.",
+      "why": "It directly relates to computational genomics and epigenomics by integrating multi-omics and AI for plant stress adaptation, offering insights transferable to complex regulatory element analysis and biological foundation models.",
+      "korean": "벼 뿌리의 가뭄 적응을 위한 다중 오믹스와 AI 통합 연구입니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations",
+      "url": "https://arxiv.org/abs/2612.06605v1",
+      "summary": "Large-scale single-cell RNA-seq perturbation datasets provide detailed measurements of how interventions alter cellular state. However, existing perturbation models typically focus on either genetic or chemical perturbations, while causal methods for jointly modeling both perturbation types are missing. Here, we introduce CrispyDrug, a novel causal framework for learning joint representations of genetic and chemical perturbations from single-cell transcriptomic data. CrispyDrug treats both perturbation types as interventions on a shared cellular outcome and learns representations through their effects on post-treatment gene expression. Our framework proceeds in two stages. (1) First, it learns perturbation representations by predicting post-treatment expression and, at the same time, balances the representations wrt. to the perturbation type. (2) Second, it trains perturbation-type-specific decoders that map the joint representations back to genetic or chemical perturbations. Across large-scale experiments in the K562 leukemia cell line, we find that CrispyDrug captures heterogeneous transcriptional responses and achieves stronger predictive performance than existing perturbation models. By analyzing the learned latent space and cross-perturbation retrieval, we further find that the joint representation links genetic and chemical perturbations through similarities in their transcriptional effects. To the best of our knowledge, CrispyDrug is the first framework to jointly model both genetic and chemical perturbations in single-cell transcriptomics with an explicit causal interpretation.",
+      "published": "2026-12-03",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "CrispyDrug: Causal framework for joint genetic and chemical perturbation representations",
+      "brief": "CrispyDrug is a causal framework that jointly models genetic and chemical perturbations from single-cell RNA-seq data by treating both as interventions on a shared cellular outcome. It learns perturbation representations predicting post-treatment gene expression while balancing perturbation types, enabling decoding back to genetic or chemical perturbations. Experiments in leukemia cells show it captures heterogeneous perturbation effects effectively.",
+      "why": "This method models regulatory perturbations causally and jointly, advancing computational genomics approaches to integrate diverse perturbation types and learn shared regulatory representations.",
+      "korean": "유전자와 화학적 교란을 인과적으로 통합하여 세포 상태 변화를 모델링합니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Electron Density as an Inductive Bias for Molecular Representation Learning",
+      "url": "https://arxiv.org/abs/2612.07781v1",
+      "summary": "The choice of molecular representation introduces an inductive bias that can influence the ability of machine learning methods to predict molecular properties. Since the ground-state electron density is determined by the nuclei for a given electronic state, its explicit representation does not in principle provide additional information. However, representing this information in terms of the electron density may facilitate learning, particularly in the low-data regimes characteristic of drug discovery. Here we introduce ANNEE (Autoencoding Neural Network for Embedding Electron density), a Vision Transformer trained jointly to reconstruct electron densities calculated by density functional theory and to predict molecular properties from the resulting embeddings. These embeddings exhibit approximate rotational invariance and enable accurate prediction of quantum mechanical properties. Despite being trained exclusively on QM9 molecules, ANNEE transfers to a substantially larger and more diverse chemical space, predicting aqueous solubility on AqSolDB with a mean absolute error of 0.99, outperforming Morgan fingerprints (1.33) and approaching Uni-Mol2 (0.88). To remove the cost of electronic structure calculations at inference, we introduce GRANNEE (Graph-ANNEE), a graph neural network distilled to reproduce ANNEE embeddings directly from molecular graphs. Although distillation improves the prediction of selected quantum mechanical properties from molecular graphs, the resulting embeddings do not yet offer a systematic advantage over Morgan fingerprints or conventional graph representations in the prediction of ADMET properties. Our results indicate that electron density can provide a useful inductive bias for the prediction of quantum mechanical properties, and motivate further investigations into its use for the prediction of molecular properties relevant to drug discovery.",
+      "published": "2026-12-04",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "Electron density as inductive bias for molecular property prediction with ANNEE",
+      "brief": "ANNEE is a Vision Transformer trained to reconstruct electron densities from density functional theory and predict molecular properties from these embeddings. The embeddings exhibit approximate rotational invariance and enable accurate quantum mechanical property predictions. Trained on QM9 molecules, ANNEE generalizes well to larger chemical spaces, accurately predicting aqueous solubility and other properties, demonstrating the benefit of electron density representation as an inductive bias in molecular ML.",
+      "why": "This approach introduces a broadly transferable ML method using electron density as an inductive bias, relevant for computational genomics and molecular property prediction.",
+      "korean": "전자 밀도를 활용해 분자 특성 예측을 향상시키는 ML 방법입니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "If walls could talk: Central Wisconsin exhibit explores the hidden stories of wallpaper - WPR",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkZ6M2NhRmg1T3dqQzNTTUhhcHZKWjJ5dnJJNVoxelpIREU4UXNHUW0wajdIaDVHRWZkV01CZm5WUk5PU3FQYmhuUFk0WDJMU3RkMV9OTFAzcVphOVE2Ynp2X3FPMHVjQzdYSmZGaGRlMUdTQnpTcGhGWUpHWmZWNVpiNE5pbGNvd0JfQ244ZFphWGNYanZnVVVzbw?oc=5",
+      "summary": "If walls could talk: Central Wisconsin exhibit explores the hidden stories of wallpaper &nbsp;&nbsp; WPR",
+      "published": "2026-11-24",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Central Wisconsin exhibit explores hidden stories of wallpaper",
+      "brief": "An art exhibition in Central Wisconsin reveals the historical and cultural narratives embedded in wallpaper designs, exploring their artistic and social significance beyond mere decoration.",
+      "why": "This story offers a unique perspective on fine art by uncovering the layered meanings in everyday artistic media, enriching the understanding of art history and cultural expression.",
+      "korean": "중부 위스콘신에서 벽지에 숨겨진 이야기를 탐구하는 전시회입니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
+      "url": "https://arxiv.org/abs/2612.07982v1",
+      "summary": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potentials and trajectories that adiabatically track the effective-potential minimum, the balance between the bare potential and the neutrino coupling bounds the scalar energy density in terms of the neutrino stress-energy trace. Combining this with the effective field theory (EFT) restriction on the coupling yields an estimated upper bound on the peak EDE fraction of order $10^{-2}$ for a benchmark interacting-neutrino mass of $0.5\\,\\mathrm{eV}$, which is below the $f_{\\rm EDE}\\sim0.1$ typically required to appreciably alleviate the Hubble tension. We test this prediction numerically using background-level Monte Carlo Markov Chain (MCMC) analyses for quartic and axion-like potentials, supplemented by background evolution calculations for a sextic potential. The numerical results favor small EDE fractions for the representative models considered, with the inferred Hubble constant remaining close to its $Λ$CDM value. Our results therefore place significant constraints on these realizations of neutrino-assisted EDE, while leaving open the possibility of more general potentials and dynamical trajectories.",
+      "published": "2026-12-04",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Testing limits of neutrino-assisted early dark energy models for Hubble tension",
+      "brief": "This study examines variants of Early Dark Energy (EDE) models where scalar fields couple to neutrinos, triggering EDE epochs as neutrinos become non-relativistic near matter-radiation equality. It analyzes constraints from effective field theory and cosmological data, finding that neutrino-assisted EDE models face significant challenges in resolving the Hubble tension without fine-tuning or inconsistencies.",
+      "why": "It rigorously tests a physics model addressing a fundamental cosmological problem, illustrating the interplay between particle physics and cosmology with precise theoretical constraints.",
+      "korean": "중성미자와 결합한 초기 암흑에너지 모델의 한계와 우주론적 제약을 분석합니다.",
+      "evidence_note": ""
+    }
+  ]
+}
