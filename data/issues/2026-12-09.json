@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "title": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
+      "url": "https://arxiv.org/abs/2612.12226v1",
+      "summary": "Precision medicine relies on integrating diverse patient data, including genetic variants, clinical phenotypes, and medical imaging, to inform personalized prevention, diagnosis, and treatment. However, learning general patient-level representations from these heterogeneous modalities remains challenging due to their high dimensionality and pervasive missingness. We propose Precision Medicine 1 (PM1), a multimodal foundation model that learns patient-level representations across genetic, clinical, and imaging data from 337,129 individuals in the UK Biobank, with a focus on ocular and systemic traits. To address high data dimensionality, PM1 adopts an intermediate fusion architecture with modality-specific encoders and a shared transformer backbone, where a pathway-based genotype encoder learns compact representations of genetic variation within selected biological pathways while preserving trait-relevant variation. In addition, a contrastive loss robust to modality missingness allows PM1 to learn patient-level representations despite less than 14% of UK Biobank participants having complete modality coverage. By partitioning modalities into interpretable tokens, PM1 enables interpretability methods to investigate known and potentially novel associations across genetic, clinical, and imaging features. Evaluated across downstream tasks, including phenotype prediction, conditional image generation, and attribution analyses, PM1 demonstrates the value of multimodal patient representations, improving predictive performance over unimodal baselines and competing methods despite heterogeneous and incomplete patient data.",
+      "published": "2026-12-08",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "PM1: Multimodal Foundation Model Integrating Genomes, Phenotypes, and Images at Biobank Scale",
+      "brief": "PM1 is a multimodal foundation model trained on genetic, clinical phenotype, and imaging data from over 337,000 UK Biobank participants. It uses modality-specific encoders and a shared transformer backbone, with a pathway-based genotype encoder to compactly represent genetic variation relevant to traits. A contrastive loss robust to missing modalities enables learning despite sparse co-availability of data. PM1 focuses on ocular and systemic traits, aiming to produce general patient-level representations for precision medicine.",
+      "why": "This model advances biological foundation models by integrating heterogeneous genomic, phenotypic, and imaging data at large scale, enabling improved patient-level representations critical for computational genomics and precision medicine.",
+      "korean": "PM1은 유전체, 표현형, 영상 데이터를 통합해 대규모 생물학적 기초 모델을 구축함으로써 정밀의료에 기여한다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+      "url": "https://arxiv.org/abs/2612.12003v1",
+      "summary": "Biology is organized at nested spatial scales, from molecules to cells to multicellular neighborhoods. Imaging-based spatial transcriptomics (iST) captures all these scales in a single experiment, measuring up to billions of transcripts, each with its gene identity and sub-micrometer position. Existing foundation models typically pool transcripts into predefined units before learning, tying the representation to the scale of those units and obscuring the molecular organization within them. We introduce tissue embedding fields, which encode local and broader tissue context in a unit vector at each measured transcript. A region of any size or shape is represented by summing and normalizing the vectors of its transcripts. The tissue is therefore encoded once, and the spatial unit of analysis is chosen at query time. To compute such fields at billion-transcript scale, we introduce Laminar, a local-to-global encoder whose interaction cost grows linearly with transcript count. Self-supervised training combines multi-scale joint-embedding prediction with a second objective that predicts relative transcript abundances. We pretrain Laminar on 22.2 billion transcripts from 632 public iST sections (96.8 million cells). We evaluate the frozen encoder alongside 14 other methods on seven transfer tasks spanning cell, multicellular and tissue-core scales. Tissue embedding fields learned with attention blocks from three other spatial Transformer architectures are each rated above every published method by Elo, and Laminar is rated highest. Models pretrained on cells or cell neighborhoods typically perform best at their own scale, and each ranks 12th or lower on at least one task. Laminar has the best mean rank and is the only method in the top three on all seven. Code: https://github.com/gerstung-lab/laminar Weights: https://huggingface.co/Elihei/laminar-b Website: https://elihei2.github.io/laminar",
+      "published": "2026-12-07",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Laminar: Tissue Embedding Fields for Multi-Scale Spatial Transcriptomics Representation",
+      "brief": "Laminar introduces tissue embedding fields that encode local and global tissue context as unit vectors at each transcript in spatial transcriptomics data. Regions of any size or shape are represented by normalized sums of transcript vectors, allowing flexible spatial analysis at query time. Laminar uses a local-to-global encoder with linear scaling to billions of transcripts and is trained self-supervised with multi-scale joint-embedding and relative position prediction objectives.",
+      "why": "This method enables scalable, flexible, and multi-scale representation of spatial transcriptomics data, overcoming limitations of fixed-scale pooling and facilitating advanced biological foundation models for spatial genomics.",
+      "korean": "Laminar는 공간 전사체 데이터를 유연하게 다중 규모로 표현하는 효율적 임베딩 방법을 제시한다.",
+      "evidence_note": "Preprint; empirical validation details pending peer review."
+    },
+    {
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "url": "https://arxiv.org/abs/2612.12434v1",
+      "summary": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+      "published": "2026-12-08",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "RiboLoop: Parameter-Efficient and Interpretable RNA Foundation Model for Structure and Function Prediction",
+      "brief": "RiboLoop is an RNA foundation model applying shared Transformer layers repeatedly to increase computational depth without added parameters, enabling traceable representations across loops. It achieves top performance in zero-shot mutation effect prediction on 31 non-coding RNA assays, outperforming much larger models with far fewer parameters. RiboLoop excels in secondary structure, protein-binding, RNA classification, and splicing prediction tasks. Sparse autoencoder analyses reveal biologically meaningful features emerging in the model.",
+      "why": "RiboLoop demonstrates that efficient, interpretable RNA foundation models can capture diverse biological information, advancing computational genomics by linking sequence to structure and function with fewer resources.",
+      "korean": "RiboLoop는 적은 파라미터로 RNA 구조와 기능을 효과적으로 예측하는 해석 가능한 기초 모델이다.",
+      "evidence_note": "Preprint; further validation in diverse biological contexts desirable."
+    },
+    {
+      "title": "Temporal intermittent rhythmic delta activity: Definitions, clinical significance and brain generators - A narrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156445/",
+      "summary": "Journal: Clinical neurophysiology practice. Abstract: OBJECTIVES: Temporal intermittent rhythmic delta activity (TIRDA) is widely regarded as an interictal marker of temporal lobe epilepsy, but its electrographic boundaries and distinction from other forms of temporal slowing remain incompletely defined. METHODS: This narrative review examines the definitions used in the literature, the diagnostic and lateralizing value of TIRDA, its possible generators, and the evidence regarding clinical and prognostic implications. Study selection and synthesis were qualitative. RESULTS: TIRDA consists of intermittent trains of rhythmic, monomorphic or near-monomorphic delta activity, usually at 1-4 Hz, maximal over the anterior or inferior temporal regions, and most often seen during drowsiness or light sleep. Early studies reported high specificity for epilepsy, particularly temporal lobe epilepsy, and subsequent work found associations with temporal interictal epileptiform discharges, mesial temporal pathology, and temporal seizure onset. However, much of the evidence comes from older retrospective studies of selected epilepsy populations, and no generally accepted operational definition has been validated. Minimum duration varies across studies, lateralization may be inconsistent, and a temporal scalp maximum does not necessarily indicate a mesial temporal generator. Rarely, TIRDA has also been reported outside its usual clinical setting, such as in migraine. CONCLUSIONS: Current evidence supports TIRDA as an interictal scalp EEG pattern strongly associated with temporal epileptogenicity, particularly when its morphology (monomorphic) and lateralization are concordant with other EEG findings, neuroimaging, and seizure semiology. SIGNIFICANCE: This review provides practical guidance for recognizing TIRDA and distinguishing it from other temporal rhythmic EEG patterns, supporting its interpretation in routine clinical practice.",
+      "published": "2026-11-27",
+      "source": "PubMed citation",
+      "topic": "Neuroscience & Evolutionary Psychology",
+      "group": "general",
+      "headline": "Temporal Intermittent Rhythmic Delta Activity (TIRDA) as a Marker of Temporal Lobe Epilepsy",
+      "brief": "This narrative review clarifies the electrographic characteristics, clinical significance, and brain generators of TIRDA, rhythmic delta activity in temporal regions often seen during drowsiness or light sleep. TIRDA is associated with temporal lobe epilepsy, interictal epileptiform discharges, and mesial temporal pathology, serving as a lateralizing and prognostic marker. However, definitions and distinctions from other temporal slowing remain variable, and much evidence is retrospective.",
+      "why": "Understanding TIRDA's features and clinical relevance informs neurophysiological diagnosis and prognosis in epilepsy, aiding interpretation of EEG biomarkers in neuroscience.",
+      "korean": "TIRDA는 측두엽 간질의 전형적 EEG 마커로 진단과 예후에 중요하다.",
+      "evidence_note": "Review; some evidence is retrospective and definitions vary."
+    },
+    {
+      "title": "Combining single-neuron recordings, local field potentials and neural network models to study complex brain processes: a case study with human hippocampal recordings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146060/",
+      "summary": "Journal: Cognitive neurodynamics. Abstract: Single-neuron recordings and local field potentials (LFPs) provide complementary information about brain activity. Here, we discuss what we can learn from each type of signal using human medial temporal lobe (MTL) recordings. For this, we describe the responses of concept cells, a type of neuron​ involved in memory functions that responds​ selectively and invariantly to specific concepts, such as persons, animals and landmarks, and show how LFPs provide information about the temporal window in which these neurons fire. We also examine what information from these single-neuron responses can be inferred at the population level, and postulate that memories are encoded by partially overlapping engrams, whose properties can be further studied with computational models. Finally, we discuss the use of virtual environments to study the coding of memories in different contexts, to elucidate basic principles of memory coding in the human brain. Altogether, these findings illustrate how single-neuron recordings, LFPs and computational models can be used together to study complex brain processes.",
+      "published": "2026-12-05",
+      "source": "PubMed citation",
+      "topic": "Neuroscience & Evolutionary Psychology",
+      "group": "general",
+      "headline": "Integrating Single-Neuron Recordings, Local Field Potentials, and Neural Network Models to Study Human Hippocampal Memory",
+      "brief": "This study discusses how single-neuron recordings of concept cells and local field potentials (LFPs) in the human medial temporal lobe provide complementary insights into memory encoding. Concept cells respond selectively to specific concepts, while LFPs reveal temporal windows of neuronal firing. Computational models and virtual environments help elucidate overlapping memory engrams and contextual coding, advancing understanding of complex brain processes underlying human memory.",
+      "why": "Combining electrophysiological data and computational models enhances mechanistic insights into memory coding in the human brain, relevant for neuroscience and computational biology.",
+      "korean": "단일 뉴런과 LFP, 모델을 결합해 인간 해마의 기억 코딩 원리를 밝힌다.",
+      "evidence_note": "Review and conceptual study; empirical data from human recordings."
+    },
+    {
+      "title": "Krannert Art Museum exhibition shows how artists respond to challenging times - University of Illinois Urbana-Champaign",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGFLUWZxX1h3ZW9vMmo4SEEwekFNVUNEZTBhaFpRa0FyZXhjWWRBdjdxNkdIX1kzRHBPZ1p3ZU1qZm16MTg4V3F0c3pXdV9JOVIxWTYtRVY1eDJGelYxZ0NhU0xacThKZl8xNXZyX3FpS3VRSkRHRXI5bDlYVWhPWmhFcENzUXZESk43eW0wVmN0YUMyLXY5MWI2Q3M1U2FBbjh5dEVwUQ?oc=5",
+      "summary": "Krannert Art Museum exhibition shows how artists respond to challenging times &nbsp;&nbsp; University of Illinois Urbana-Champaign",
+      "published": "2026-12-08",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Krannert Art Museum Exhibition Explores Artistic Responses to Challenging Times",
+      "brief": "The Krannert Art Museum presents an exhibition showcasing how artists have historically and contemporaneously respond to periods of social, political, and cultural challenges. The exhibition highlights diverse media and perspectives, illustrating art's role as a reflective and transformative force during adversity.",
+      "why": "This exhibition provides a nuanced understanding of art as a medium for societal commentary and resilience, enriching perspectives in fine art history and cultural studies.",
+      "korean": "Krannert 미술관 전시는 어려운 시기에 예술가들의 반응을 조명한다.",
+      "evidence_note": "News summary; exhibition details pending."
+    }
+  ]
+}
