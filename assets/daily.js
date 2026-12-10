@@ -21,6 +21,38 @@
   const audio = window.speechSynthesis;
   const speedSelect = document.getElementById("speech-speed");
   const speed = () => Number(speedSelect?.value || 1);
+  const VOICE_KEY = "daily-curiosity-speech-voice-v1";
+  const localEnglishVoices = () => audio.getVoices().filter(v => v.localService && /^en(?:-|$)/i.test(v.lang));
+  let preferredVoice = "";
+  try { preferredVoice = localStorage.getItem(VOICE_KEY) || ""; } catch {}
+  function addVoicePicker() {
+    const controls = document.querySelector(".audio-controls");
+    if (!speechAvailable || !controls) return;
+    const label = makeElement("label", "", "Voice");
+    label.htmlFor = "speech-voice";
+    const select = makeElement("select");
+    select.id = "speech-voice";
+    controls.append(label, select);
+    const refresh = () => {
+      const voices = localEnglishVoices();
+      const automatic = makeElement("option", "", voices.length ? "Automatic" : "No local English voices");
+      automatic.value = "";
+      select.replaceChildren(automatic);
+      for (const voice of voices) {
+        const option = makeElement("option", "", voice.name + " (" + voice.lang + ")");
+        option.value = voice.voiceURI;
+        select.append(option);
+      }
+      select.value = voices.some(v => v.voiceURI === preferredVoice) ? preferredVoice : "";
+      select.disabled = !voices.length;
+    };
+    select.addEventListener("change", () => {
+      preferredVoice = select.value;
+      try { localStorage.setItem(VOICE_KEY, preferredVoice); } catch {}
+    });
+    audio.addEventListener("voiceschanged", refresh);
+    refresh();
+  }
   let speaking = false;
   let activeStoryId = null;
   function setSpeechUI() {
@@ -46,15 +78,20 @@
     if (!speechAvailable) { alert("This browser does not support speech playback."); return; }
     const scripts = stories.map(sayText).filter(Boolean);
     if (!scripts.length) return;
+    const voices = localEnglishVoices();
+    const voice = voices.find(v => v.voiceURI === preferredVoice)
+      || voices.find(v => v.default)
+      || voices.find(v => v.lang.toLowerCase() === "en-us")
+      || voices[0];
+    if (!voice) { alert("No on-device English voice is available in this browser."); return; }
     stopSpeech();
     speaking = true;
     activeStoryId = storyId;
     scripts.forEach((script, index) => {
       const utterance = new SpeechSynthesisUtterance(script);
-      utterance.lang = "en-US";
+      utterance.lang = voice.lang;
       utterance.rate = speed();
-      const voice = audio.getVoices().find(v => v.lang?.toLowerCase().startsWith("en") && v.localService);
-      if (voice) utterance.voice = voice;
+      utterance.voice = voice;
       if (index === scripts.length - 1) {
         utterance.onend = () => { speaking = false; activeStoryId = null; setSpeechUI(); };
         utterance.onerror = () => { speaking = false; activeStoryId = null; setSpeechUI(); };
@@ -148,6 +185,7 @@
     if (audio.paused) audio.resume(); else audio.pause();
     setSpeechUI();
   });
+  addVoicePicker();
   if (!speechAvailable) document.querySelectorAll(".audio-controls, .listen-story").forEach(el => { el.hidden = true; });
   const search = document.getElementById("search");
   const period = document.getElementById("period");
