@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "title": "Integrating multi-omic QTLs and predictive models reveals regulatory architectures at immune-related GWAS loci in CD4(+) T lymphocytes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160214/",
+      "summary": "Journal: Cell genomics. Abstract: Functional interpretation is essential for understanding how genetic variants contribute to complex traits. We integrated molecular quantitative trait locus (QTL) mapping from single-cell expression and bulk chromatin accessibility profiles with predicted variant effects from a deep learning model trained on matched accessibility profiles. We identified regulatory effects on gene expression, chromatin accessibility, and predicted transcription factor binding, revealing colocalized regulatory signals and the inferred directional relationships between accessibility and transcription. While predicted variant effects correlated with molecular QTLs (molQTLs), only a small fraction of empirically detected molQTLs was discovered by predictive models. molQTLs, primarily those affecting chromatin, indicated potential molecular drivers for 39.1% of immune-related genome-wide association study (GWAS) loci, with the deep learning approach providing insights into 14.3% of GWAS loci. These results highlight the value of multi-omic data and systematic integration of empirical and predictive approaches to interpret regulatory effects of genetic variants.",
+      "published": "2026-12-09",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Multi-omic QTL integration reveals immune-related regulatory architectures in CD4+ T cells",
+      "brief": "This study integrates single-cell expression and bulk chromatin accessibility QTLs with deep learning-predicted variant effects to identify regulatory mechanisms at immune-related GWAS loci in CD4+ T lymphocytes. It reveals colocalized regulatory signals affecting gene expression and chromatin accessibility, with deep learning providing insights into 14.3% of GWAS loci, highlighting the value of multi-omic data integration for functional interpretation.",
+      "why": "It advances understanding of genetic regulation in immune cells by combining multi-omic QTLs and predictive models, relevant for computational genomics and regulatory element analysis.",
+      "korean": "다중 오믹 QTL 통합으로 CD4+ T 세포의 면역 관련 유전자 조절 구조를 밝혔습니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Learning patient similarity from tumor genomics for precision oncology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
+      "summary": "Journal: Cell. Abstract: Precision oncology is challenging for patients without actionable biomarkers or with resistance to biomarker-directed therapies. Using real-world clinicogenomic data from breast cancer and pan-cancer cohorts, we developed a deep learning framework to measure patient similarity based on embedded tumor genomic profiles and associate patient subgroups with shared therapeutic outcomes. This framework recovered clinically meaningful patient clusters reflecting expected and previously unknown therapeutic associations, as well as patient-specific neighborhoods that could inform therapeutic trajectories across multiple clinical contexts, including patients without actionable genomic biomarkers and those with cancer of unknown primary. This patient-similarity-based modeling framework distills complex clinicogenomic data into context-specific information that may augment clinician judgment and provides a foundation for an actively learning, patient-centered precision oncology platform.",
+      "published": "2026-12-10",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Deep learning framework for patient similarity from tumor genomics in precision oncology",
+      "brief": "Using real-world clinicogenomic data from breast and pan-cancer cohorts, this work develops a deep learning framework embedding tumor genomic profiles to measure patient similarity. It identifies clinically meaningful patient clusters and therapeutic associations, including for patients without actionable biomarkers, providing a foundation for patient-centered precision oncology platforms.",
+      "why": "It introduces a broadly transferable ML method to distill complex tumor genomics into actionable patient similarity metrics, aiding precision oncology decisions.",
+      "korean": "종양 유전체 기반 환자 유사성 학습으로 정밀 종양학에 기여합니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "url": "https://arxiv.org/abs/2612.11642v1",
+      "summary": "H&E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, quantitative, reproducible, and scalable AI-based tissue profiling of whole slides. However, the prognostic value of biomarkers derived from such systems has not been validated systematically across cancer types. Here, we derived six established biomarkers from the features of HETA, an AI application for comprehensive H&E tissue profiling, and evaluated them in 3,946 patients across ten cancer types from The Cancer Genome Atlas (TCGA). The biomarkers reflect immune organization and infiltration (mature tertiary lymphoid structures and stromal tumor-infiltrating lymphocytes), proliferation (mitosis), nuclear atypia (nuclear pleomorphism), hypoxia (necrosis), and vascularization (endothelial cells). The HETA-derived biomarkers reproduced established prognostic associations beyond the clinical baseline of age, sex, and stage, and were aligned with matched transcriptomic and genomic data in an orthogonal validation. Moreover, combining biomarkers improved risk stratification over individual biomarkers in many cancer types and identified potential high-risk patient subgroups. While this study focused on established prognostic biomarkers and their combinations, validated AI-based systems such as HETA profile the tumor microenvironment comprehensively on H&E, which makes them a versatile platform for the discovery of new and complex biomarkers in translational research and clinical trials, and facilitates their standardized application in clinical diagnostics.",
+      "published": "2026-12-07",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Pan-cancer validation of prognostic H&E biomarkers using AI-based tissue profiling",
+      "brief": "This study derives six established prognostic biomarkers from features of HETA, an AI application for comprehensive H&E tissue profiling, and evaluates them across 3,946 patients in ten cancer types from TCGA. The biomarkers reflect immune infiltration, proliferation, nuclear atypia, hypoxia, and vascularization, reproducing known prognostic associations beyond clinical variables, demonstrating foundation model utility in histopathology biomarker standardization.",
+      "why": "It validates AI foundation models for standardized, scalable prognostic biomarker extraction from histopathology, advancing biological foundation models in computational genomics.",
+      "korean": "AI 기반 H&E 조직 프로파일링으로 암 예후 바이오마커를 표준화하고 검증했습니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Support the Denver Art Museum and Save This Holiday Season - Denver Art Museum",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTZQYlVjNUpZdDludTJIN3lHdGFWZTgyTjlTQUV5ZGVobzlveE1pbHk2QmpSSF9iMWZvSFhVUXlQZlVzTDVuT3ExTDJ6VGoxRTdfdXlIMW1Pam45cXdXcHJZMG1ZcmdjcHl6M2NLUVJlYWd5NFF2b0oxV3pPVVFHanJPWmpzSkFJOUxUcTNZcG5KTHc?oc=5",
+      "summary": "Support the Denver Art Museum and Save This Holiday Season &nbsp;&nbsp; Denver Art Museum",
+      "published": "2026-11-27",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Support the Denver Art Museum and Save This Holiday Season",
+      "brief": "The Denver Art Museum encourages public support during the holiday season, highlighting opportunities to engage with and contribute to the museum's programs and collections.",
+      "why": "It reflects community engagement and fundraising efforts important for sustaining fine art institutions.",
+      "korean": "덴버 미술관을 지원하는 연말 시즌 캠페인입니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "This museum wants you to get sweaty while enjoying its art - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0lhcXh4ekJ2TGdyNjFPektIS0dSSl9xQXRheWJNMlg2M1Z2OTBxNjBUOEpUYjRLSENQTWhqTUQyaGNoYk9tcHJtOElRM1JvVWxfcUI2X25mYVJKZ0hFOFN6WllWTk1NNGUzcVQta1FzaFFlTGx0dm9MdXJtN05kLQ?oc=5",
+      "summary": "This museum wants you to get sweaty while enjoying its art &nbsp;&nbsp; CNN",
+      "published": "2026-11-27",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "This museum wants you to get sweaty while enjoying its art",
+      "brief": "A museum initiative encourages visitors to engage physically with art exhibits, promoting an interactive and immersive experience that combines physical activity with art appreciation.",
+      "why": "It showcases innovative approaches to experiential art engagement, blending physicality with fine art appreciation.",
+      "korean": "미술관에서 예술 감상과 함께 신체 활동을 권장합니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Galleries for 18th to 20th Century Art - Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmtRWEtWUW91S1lMaVBSRngtOW9HeVZCTzc4YWxqYWlKLVlpTUctUjQyUjhla0kybjhXakNqMEdHZ25NalhlNGh1YWFpSmZ4UzdwdjZqZ08zTVhsQ1VsS1otT09sd3pJVVhvWHFYcHdnM2c3SFB4MjNQcUtlR2wzZW5COHVXVGJs?oc=5",
+      "summary": "Galleries for 18th to 20th Century Art &nbsp;&nbsp; Smithsonian",
+      "published": "2026-12-08",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Galleries for 18th to 20th Century Art at the Smithsonian",
+      "brief": "The Smithsonian offers galleries dedicated to art from the 18th to 20th centuries, providing historical context and showcasing significant works across these periods.",
+      "why": "It highlights curated fine art collections spanning key historical eras, relevant for art history scholarship.",
+      "korean": "스미소니언의 18~20세기 미술 전시관 소개입니다.",
+      "evidence_note": ""
+    }
+  ]
+}
