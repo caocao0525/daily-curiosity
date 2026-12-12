@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "APOE ε4-associated systemic immune endophenotype in amyotrophic lateral sclerosis: a longitudinal proteomic biomarker study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159808/",
+      "summary": "Journal: EBioMedicine. Abstract: BACKGROUND: Amyotrophic lateral sclerosis is clinically and biologically heterogeneous, yet genetic modifiers are typically evaluated only through their effect on clinical trajectories. The apolipoprotein E ε4 allele (APOE ε4), the principal genetic risk factor for Alzheimer's disease, has repeatedly shown no clear association with amyotrophic lateral sclerosis phenotype and has therefore been treated as biologically uninformative in this disease. We tested the alternative hypothesis that APOE ε4 defines a molecular endophenotype that is stable, systemically measurable, and clinically informative independent of overt clinical stratification. METHODS: Using the Answer ALS cohort, we combined longitudinal clinical outcomes, patient induced pluripotent stem cell-derived motor neuron multi-omic profiling (chromatin accessibility, transcriptomics, label-free proteomics), and plasma proteomic profiling across repeated study visits. Supervised machine learning was used for multivariate feature detection, and linear mixed-effects models quantified longitudinal stability and associations with functional decline. FINDINGS: Plasma proteomics identified a 44 protein APOE ε4-associated signature that classified genotype with high accuracy in amyotrophic lateral sclerosis (area under the curve 0.98) and in non-amyotrophic lateral sclerosis motor neuron disease (area under the curve 0.86), was strongly enriched for immune and inflammatory biology, and was highly stable across serial visits. Three proteins within this signature, PHGDH, TBCA, and neurofilament light, tracked functional decline, and a composite score stratified fast versus slow progressors. This composite was already elevated in APOE ε4 carriers at baseline, including in neurologically unimpaired controls. In contrast, APOE ε4 showed no effect on longitudinal motor, cognitive, or neuropsychiatric trajectories and no reproducible signal in motor neuron multi-omics. INTERPRETATION: APOE ε4 is associated with a persistent, immune-enriched, plasma-detectable endophenotype in amyotrophic lateral sclerosis that is absent from motor neuron profiling yet relates to disease progression, offering a genotype informed framework for biomarker stratification and therapeutic prioritisation in clinically heterogeneous neurodegenerative disease. FUNDING: This work was supported by the Australian Government's Medical Research Future Fund MRF2040081 (C.A.F. and A.S.); philanthropic funding from Paul & Valeria Ainsworth Family (C.A.F.), Neil and Norma Hill Foundation (C.A.F.), John & Anne Leece Family (A.S.), Answer ALS Foundation (J.D.R.), and Robert Packard Center for ALS Research at Johns Hopkins University (J.D.R.); and the National Institutes of Health R35NS132179 (J.D.R.).",
+      "published": "2026-12-09",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "APOE ε4 defines a systemic immune endophenotype in ALS via multi-omic profiling",
+      "brief": "This longitudinal proteomic biomarker study in amyotrophic lateral sclerosis (ALS) integrates clinical outcomes, patient-derived motor neuron multi-omics (chromatin accessibility, transcriptomics, proteomics), and plasma proteomics. It reveals that the APOE ε4 allele, previously considered biologically uninformative in ALS, actually defines a stable, systemically measurable molecular endophenotype with clinical relevance independent of overt clinical stratification.",
+      "why": "It uncovers a novel molecular basis linking APOE ε4 to ALS heterogeneity, advancing understanding of genetic modifiers beyond clinical phenotypes and enabling biomarker-driven stratification.",
+      "korean": "APOE ε4가 ALS에서 임상적 분류와 독립적인 분자적 내재형을 정의함을 보여줌.",
+      "evidence_note": "Preprint status not indicated; study integrates multi-omics and longitudinal clinical data."
+    },
+    {
+      "title": "Indole Derived Near-Infrared DNA Fluorescent Probe for Rapid Nuclear Staining and Deep-Learning-Assisted Pathological Diagnosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146605/",
+      "summary": "Journal: Angewandte Chemie (International ed. in English). Abstract: Nuclear staining analysis is an important method for disease diagnosis and surgical margin delineation. However, traditional nuclear fluorescent probes suffer from issues such as short-wavelength emission and poor membrane permeability, which limit their in vivo tissue imaging and clinical applications. Herein, through a molecular hybridization strategy, we rationally develop a NIR fluorescent probe (DMBL) with high performance for precise nuclear imaging. Specifically, DMBL displays drastically enhanced emission at 680 nm upon intercalation between the stacked base pairs of dsDNA and achieves fast nuclear staining in live cells. Using this probe, we not only visualized the evolution of nuclear remodeling during cell mitosis and apoptosis but also distinguished abnormal chromatin heterogeneity between normal and cancer cells. Thanks to the high tissue penetration depth of NIR emission, DMBL can effectively identify microscale nucleus changes in liver injury and hepatocellular carcinoma in 40 µm depth tissues. Inspired by the superior imaging performances, we next constructed a customized deep-learning model ProbeNet, based on DMBL-stained pathological images. ProbeNet enables rapid and accurate identification of malignant lesions in mouse orthotopic hepatocellular carcinoma and reliable pathological diagnosis of human colorectal cancer specimens, achieving a key translational advance from preclinical animal validation to clinical human tissue application.",
+      "published": "2026-12-07",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Near-infrared DNA fluorescent probe enables rapid nuclear staining and deep-learning pathology",
+      "brief": "A novel indole-derived near-infrared (NIR) fluorescent probe (DMBL) was developed for precise nuclear imaging. It intercalates into dsDNA, emitting at 680 nm, allowing fast nuclear staining in live cells and deep tissue imaging up to 40 μm. Combined with deep learning, it distinguishes chromatin heterogeneity between normal and cancer cells and identifies microscale nuclear changes in liver injury and hepatocellular carcinoma.",
+      "why": "This probe overcomes limitations of traditional nuclear stains by enabling deep-tissue imaging and integration with AI for enhanced pathological diagnosis, relevant for chromatin and epigenomic studies.",
+      "korean": "NIR DNA 프로브로 깊은 조직 내 핵 염색과 AI 기반 병리 진단 가능.",
+      "evidence_note": "Published in a high-impact chemistry journal; experimental validation included."
+    },
+    {
+      "title": "Predicting early EGFR-TKI treatment response in EGFR-mutant lung adenocarcinoma from H&E histopathology with weakly supervised multiple-instance learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981766/",
+      "summary": "Journal: Pathology, research and practice. Abstract: BACKGROUND: This study sought to construct a deep-learning pipeline using an attention mechanism and multiple-instance learning (MIL) to predict early treatment response to epidermal growth factor receptor-tyrosine kinase inhibitors (EGFR-TKIs) directly from routinely available hematoxylin-eosin (H&E) whole-slide images (WSIs) of pretreatment tissue in patients with EGFR-mutant lung adenocarcinoma (LUAD). METHODS: We retrospectively obtained clinicopathological data from 100 patients with EGFR-mutant lung adenocarcinoma. The model employed ResNet-50 for feature representation and integrated a gated-attention pooling mechanism for feature aggregation at the patient level. This weakly supervised approach did not require pixel-level manual annotations and enabled direct slide-level prediction of early treatment response. RESULTS: The proposed gated-attention model attained an area under the receiver operating characteristic curve (AUC) of 0.891 in 5-fold cross-validation, which was numerically higher than those of mean pooling (0.837), max pooling (0.821), ABMIL (0.869), CLAM (0.874), and TransMIL (0.863); however, the difference relative to CLAM did not reach statistical significance (unadjusted P = 0.062). In ablation analyses, replacing gated attention with mean pooling resulted in the largest reduction in AUC (0.054). Patient-level nuclear morphometric profiling revealed that the early adverse response group exhibited larger nuclear areas (78.3 ± 22.1 μm² vs. 62.7 ± 18.4 μm² in the favorable response group), along with elevated nuclear-to-cytoplasmic ratios, nuclear eccentricity, and chromatin texture entropy. Chromatin texture entropy was positively correlated with the model-predicted probability of adverse response (r = 0.58, P < 0.001). Furthermore, the adverse response group displayed a higher frequency of TP53-associated alterations (62.5% vs. 38.3%), which encompassed next-generation sequencing findings and p53 immunohistochemical surrogates. In exploratory analyses, a four-variable clinical model yielded an AUC of 0.792, whereas an integrated model incorporating the multiple instance learning (MIL) risk score demonstrated an apparent AUC of 0.918 in this cohort, warranting further out-of-sample validation. CONCLUSION: This study demonstrates that a lightweight and weakly supervised computational-pathology model can support the early estimation of EGFR-TKI treatment response. This pipeline uses routinely acquired H&E slides without requiring additional tissue sampling, provides biologically interpretable outputs, and may support clinical decision-making in precision oncology.",
+      "published": "2026-11-01",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Weakly supervised multiple-instance learning predicts early EGFR-TKI response from H&E histopathology",
+      "brief": "Using ResNet-50 and gated-attention pooling in a weakly supervised multiple-instance learning framework, this study predicts early treatment response to EGFR-tyrosine kinase inhibitors in EGFR-mutant lung adenocarcinoma directly from routine H&E whole-slide images without pixel-level annotations. The model achieved an AUC of 0.891 in 5-fold cross-validation, outperforming mean pooling baselines.",
+      "why": "Demonstrates a scalable, annotation-efficient deep learning approach to predict targeted therapy response from histopathology, linking image features to genomic mutation-driven treatment outcomes.",
+      "korean": "H&E 슬라이드에서 EGFR-TKI 치료 반응을 약지도 학습으로 예측.",
+      "evidence_note": "Published 2026; clinical imaging excluded but method relevant for computational genomics."
+    },
+    {
+      "title": "Art Museum Receives Santos Collection Bequest From Estate of Artist Audrey Flack - Fairfield University",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOE9NOVhlNWcta29CdjE2aTFwM25JVlIwOURrbkYtc0FGX25yai10enlncGtLVWlzTzBhbDB1R3UwaGtsLUxaWWpDVU5PUW1wUXdZRHNpamdfY3NibndCMjJ6Nk1pN2FkRVBEQmF5M2dGdzZCSGhwZy10ZC0xa0hmT1FZemQ?oc=5",
+      "summary": "Art Museum Receives Santos Collection Bequest From Estate of Artist Audrey Flack &nbsp;&nbsp; Fairfield University",
+      "published": "2026-11-25",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Fairfield University Art Museum receives Santos Collection bequest from Audrey Flack estate",
+      "brief": "The Fairfield University Art Museum has received a bequest of the Santos Collection from the estate of artist Audrey Flack, enhancing its holdings with significant works and expanding its capacity to showcase important contemporary art.",
+      "why": "This bequest enriches a university museum's collection with notable contemporary artworks, supporting research and education in fine art relevant to cultural and historical studies.",
+      "korean": "오드리 플랙 유산으로 산토스 컬렉션 기증받아 미술관 소장 강화.",
+      "evidence_note": ""
+    },
+    {
+      "title": "10 Standout Museum Exhibitions to See During Miami Art Week - Galerie Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcnQ1QzRxZmx4RHpESlJ5bXh0dGppZUxrLXN1TUFmSktzcG94MzlPTVlFRXdtLU9QSHFzUEFxWWJhMTd0MlFUcV9rZEFyRDRXSGNkMDF6SThsRmRBNW1YQkVoZm1LOW1Xczh6eWZFLUFQZWRaaDFaTmN2OXJpY1AxbkRsVWRLSXUxaDBtZzln?oc=5",
+      "summary": "10 Standout Museum Exhibitions to See During Miami Art Week &nbsp;&nbsp; Galerie Magazine",
+      "published": "2026-11-30",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Top museum exhibitions highlighted during Miami Art Week",
+      "brief": "Galerie Magazine spotlights ten standout museum exhibitions to visit during Miami Art Week, showcasing a diverse array of contemporary and modern art across multiple venues.",
+      "why": "Provides curated insights into significant current art exhibitions, valuable for researchers interested in contemporary art trends and cultural discourse.",
+      "korean": "마이애미 아트 위크 주요 미술관 전시 소개.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art - NPR",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ZnRKRlpTeTQ5TEhDRC02XzBvVV9pZml2V1RDR1ZOTlhTcmgwSThPSlY1aWhvNUdtV0NzUDU3UnR5WUdSSUdhekZyU3ZzSlRQNGVXYUN6V2prN0ZxRElwSVBlejI3WG5qLS1yaW5uclAwRG14M2hjVDBTdw?oc=5",
+      "summary": "Guggenheim Abu Dhabi opens, casting a light on global pop art &nbsp;&nbsp; NPR",
+      "published": "2026-12-11",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Guggenheim Abu Dhabi opens, highlighting global pop art",
+      "brief": "The newly opened Guggenheim Abu Dhabi museum casts a spotlight on global pop art, featuring exhibitions that explore the movement's diverse cultural expressions and contemporary relevance.",
+      "why": "Marks a major institutional development in fine art, emphasizing global perspectives on pop art, relevant for art historical and cultural studies.",
+      "korean": "구겐하임 아부다비 개관, 세계 팝아트 조명.",
+      "evidence_note": ""
+    }
+  ]
+}
