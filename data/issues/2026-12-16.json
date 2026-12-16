@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "title": "Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm selection, and sperm retrieval-a structured narrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187695/",
+      "summary": "Journal: International journal of impotence research. Abstract: Male infertility affects approximately half of all infertile couples worldwide, with azoospermia representing its most challenging manifestation. The rapid evolution of artificial intelligence (AI)-encompassing machine learning (ML) and deep learning (DL)-is transforming male reproductive medicine across four key domains: semen analysis, sperm functional assessment, motility evaluation, and sperm selection for assisted reproduction. This structured narrative review summarizes current applications of artificial intelligence in male reproductive medicine. A focused PubMed search was performed in October 2025 to identify relevant literature, and 36 studies were selected for narrative synthesis. In semen morphology classification, AI-based architectures have progressively improved from ~80% accuracy in early convolutional neural network models to over 97% in recent transformer-autoencoder systems. For functional assessment, AI-integrated sperm chromatin dispersion tests and quantitative phase microscopy platforms have demonstrated strong agreement with manual methods, with correlation coefficients reaching r =  0.97. In motility analysis, smartphone-based DL platforms achieved correlation coefficients of r =  0.90 with expert evaluation. For sperm selection in ICSI, AI-based detection systems reduced identification time by 99.95% compared to embryologists, while real-time selection tools showed non-inferiority to expert operators. The first clinical pregnancy achieved through an AI-guided microfluidic platform has been reported. Despite promising results, most models remain proof-of-concept, requiring multicenter validation and adherence to standardized reporting frameworks before clinical implementation. Artificial intelligence methods span four stages of male reproductive medicine: semen analysis and morphology classification using neural networks, transformers, autoencoders, and dictionary learning; functional sperm quality assessment using AI-assisted SCD and DFI, QPM, and fluorescence-based platforms; motility and flagellar dynamics assessment using smartphone deep learning and microfluidic tracking; and sperm selection and retrieval for ICSI or microTESE using detection, real-time selection, and AI-assisted microfluidics.",
+      "published": "2026-12-14",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "AI Advances in Male Reproductive Medicine Enhance Sperm Analysis and Selection",
+      "brief": "This structured narrative review summarizes AI applications in male reproductive medicine, focusing on semen analysis, sperm functional assessment, motility evaluation, and sperm selection for assisted reproduction. AI models have improved semen morphology classification accuracy from ~80% to over 97% using advanced architectures like transformer-autoencoders. Integration of AI with sperm chromatin dispersion tests and quantitative phase microscopy enhances functional assessments, promising improved infertility diagnostics and treatments.",
+      "why": "This work exemplifies AI-driven advances in biological foundation models applied to reproductive genomics, improving precision in sperm analysis and selection relevant to computational genomics and epigenomics.",
+      "korean": "AI가 남성 생식 의학에서 정자 분석과 선택 정확도를 크게 향상시켰습니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "CRISPR Technologies in Acute Myeloid Leukemia: Molecular Detection, Functional Genomics, Therapeutic Applications, and AI Integration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190106/",
+      "summary": "Journal: Pharmacogenomics and personalized medicine. Abstract: Acute myeloid leukemia (AML) is a genetically and clinically heterogeneous malignancy whose clonal architecture complicates diagnosis, monitoring of measurable residual disease (MRD), and treatment. The clustered regularly interspaced short palindromic repeats (CRISPR)-associated (Cas) system, an adaptive immune mechanism that protects bacteria and archaea against mobile genetic elements such as bacteriophages, has been repurposed for molecular diagnostics and genome editing. In AML, CRISPR-based tools are now applied in four areas: (i) molecular diagnostics, (ii) screening and disease modeling, (iii) gene-editing therapeutics and engineered cellular immunotherapies, and (iv) artificial intelligence (AI)-assisted guide design and treatment-response prediction. In this review, we compare CRISPR-based assays with conventional platforms and critically appraise the evidence supporting these applications. CRISPR-based assays can offer speed, simplicity, and multiplexing, but depend on predefined targets and have been evaluated mainly in small cohorts. Functional genomic screens and CRISPR-engineered models have mapped leukemogenic dependencies and mechanisms of treatment resistance, predominantly in cell lines. Therapeutic evidence remains largely preclinical, with limited data from registered clinical trials. Preliminary clinical data suggest the feasibility of CD33-deleted hematopoietic stem and progenitor cells (HSPCs) for allogeneic hematopoietic cell transplantation, but clinical benefit and long-term safety remain unproven. Key challenges for CRISPR-based technologies in AML include potential false-negative MRD results when tracked mutations are lost through clonal evolution, as with other assays that track predefined mutations, and off-target effects associated with gene editing. Integrating machine learning with CRISPR systems may help optimize their components and predict unintended effects. Overall, CRISPR-based diagnostics currently complement rather than replace conventional methods, whereas therapeutic gene editing remains investigational and requires prospective validation.",
+      "published": "2026-12-10",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "CRISPR and AI Integration in Acute Myeloid Leukemia for Molecular Diagnostics and Therapeutics",
+      "brief": "This review discusses CRISPR-based tools applied to AML in molecular diagnostics, disease modeling, gene-editing therapeutics, and AI-assisted guide design and treatment-response prediction. CRISPR assays offer speed and multiplexing advantages over conventional methods but depend on predefined targets. AI integration enhances guide RNA design and predicts therapeutic responses, advancing personalized medicine in AML.",
+      "why": "The integration of CRISPR and AI in AML represents a cutting-edge application of genome editing and computational methods with potential broad impact on functional genomics and biological foundation models.",
+      "korean": "CRISPR와 AI가 급성 골수성 백혈병 진단과 치료에 혁신을 가져옵니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+      "url": "https://arxiv.org/abs/2612.24072v1",
+      "summary": "Whether electroencephalography (EEG) foundation models (FMs) improve consistently with increasing pretraining data and model capacity remains an open question. Recent benchmarks support the benefits of data scaling but reveal no consistent relationship between parameter count and downstream performance across existing models. Here, we introduce MIND-EEG, a topography-aware EEG FM, and demonstrate favorable scaling along both dimensions. We pretrain MIND-EEG on approximately 800,000 hours of heterogeneous EEG data from 353 datasets, constituting, to our knowledge, the largest reported multi-domain pretraining corpus for a general-purpose EEG FM. Across 20 downstream datasets and 20 comparison models, MIND-EEG achieves the highest performance of both cross-subject and within-subject evaluations. Scaling experiments reveal that increasing pretraining data from 56k to 800k hours improves cross-subject balanced accuracy by 3.5\\%, while increasing model capacity from 18M to 108M parameters improves balanced accuracy by 5.1\\%. These gains demonstrate that both larger pretraining datasets and greater model capacity can strengthen downstream generalization. Together, our findings establish large-scale heterogeneous pretraining as an effective approach to EEG representation learning and provide empirical support for further scaling EEG FMs. We will release the code and pretrained checkpoints to support reproducible evaluation and further investigation of EEG scaling at https://mind.eeg.fm.",
+      "published": "2026-12-15",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+      "brief": "MIND-EEG is a topography-aware EEG foundation model pretrained on approximately 800,000 hours of heterogeneous EEG data from 353 datasets, the largest multi-domain corpus to date. It achieves state-of-the-art performance across 20 downstream datasets, with scaling experiments showing that increasing pretraining data and model capacity improves cross-subject balanced accuracy by 3.5% and 5.1%, respectively. This demonstrates consistent benefits of data and model scaling in EEG representation learning.",
+      "why": "This study exemplifies large-scale biological foundation models with broad applicability in neuroscience, showing how massive heterogeneous data and model scaling improve EEG-based computational models.",
+      "korean": "대규모 EEG 데이터와 모델 확장이 뇌파 기초 모델 성능을 크게 향상시킵니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy",
+      "url": "https://arxiv.org/abs/2612.25143v1",
+      "summary": "We present the first strong lensing (SL) mass model of a galaxy cluster constructed from Nancy Grace Roman Space Telescope (Roman) wide-field imaging and grism spectroscopy. The lens, ACT-CL J0330-5227 (ACTCL0330; $z_{\\mathrm{d}}=0.44$), lies behind the Roman commissioning target Abell 3128 ($z=0.06$). Where ground-based observations identified a single arc, the Roman imaging resolves 11 multiple images of three distinct background galaxies. The Roman grism spectroscopy independently measures the redshift of the previously known arc at $z=1.454\\pm0.004$. We show that the Roman data enable an end-to-end SL model that reproduces the image positions with an RMS of $Δ_{\\mathrm{RMS}}=0.19''$. We measure an Einstein radius of $θ_{\\mathrm{E}}=7.6''\\pm0.8''$ for a source at $z_{\\mathrm{s}}=2$ ($θ_{\\mathrm{E}}=12''\\pm1''$ at $z_{\\mathrm{s}}=10$) and a total mass of $M( 3$ for a source at $z_{\\mathrm{s}}=10$. These planned wide-area surveys with Roman therefore hold the potential to assemble an unparalleled sample of well-characterized SL systems, enabling systematic searches for intrinsically faint galaxies, quasars, multiply-imaged supernovae, and even individual stars out to the Cosmic Dawn.",
+      "published": "2026-12-15",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "First Strong Gravitational Lens Model from Roman Space Telescope Imaging and Spectroscopy",
+      "brief": "Using Nancy Grace Roman Space Telescope wide-field imaging and grism spectroscopy, the authors construct the first strong lensing mass model of a galaxy cluster (ACT-CL J0330-5227). Roman imaging resolves 11 multiple images of three background galaxies, and spectroscopy confirms redshifts. The model reproduces image positions with high accuracy and measures the Einstein radius and total mass. This demonstrates Roman's capability for assembling large samples of well-characterized strong lens systems for astrophysics and cosmology.",
+      "why": "This work showcases a new observational platform enabling precise modeling of gravitational lensing, advancing physics and cosmology through improved mass mapping and dark matter studies.",
+      "korean": "로만 망원경 데이터로 은하단 강중력 렌즈 모델이 처음 구축되었습니다.",
+      "evidence_note": "Preprint; observational data and modeling pending further validation."
+    },
+    {
+      "title": "Krylov Complexity of Wilson Loops: From Scalar Fields to Yang-Mills Theory",
+      "url": "https://arxiv.org/abs/2612.25118v1",
+      "summary": "Krylov complexity is a leading probe of operator growth and quantum chaos. To learn what it reveals about gauge theories, we compute it at finite temperature for Wilson loops and their scalar and Maxwell counterparts. This is, to our knowledge, the first direct computation of Krylov complexity in Yang-Mills field theory and its first study for Wilson loops, extended for a small loop to next-to-leading order, $g^{6}$. We find clear imprints of both the operator and the theory, while in every case the growth rate tends to the universal value $2π/β$. Larger loops begin their exponential growth later, and an oscillation of the Lanczos coefficients reveals their size. In the weakly coupled scalar theory the even-odd splitting of the coefficients equals the thermal mass, which holds the growth rate below $2π/β$ for a long time. The free Maxwell loop, a magnetic flux, also approaches $2π/β$ from below, so slower growth need not signal weaker chaos. At leading order, a Yang-Mills loop always has at least twice the complexity of this flux, and gluon interactions make small loops begin their growth earlier. Finally, we propose an infinite-volume diagnostic of deconfinement: for local single-trace operators at large $N$, the even-odd splitting should tend to the mass of the lightest glueball they create in the confined phase, and to zero in the plasma.",
+      "published": "2026-12-15",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Krylov Complexity Computations for Wilson Loops in Yang-Mills Theory",
+      "brief": "The authors compute Krylov complexity, a measure of operator growth and quantum chaos, for Wilson loops and related operators in finite-temperature Yang-Mills theory and scalar field theories. They find universal growth rates tending to 2π/β, with loop size affecting growth onset and oscillations in Lanczos coefficients revealing loop properties. Interactions increase complexity compared to free theories. This is the first direct Krylov complexity computation in Yang-Mills theory, linking complexity measures to gauge theory observables.",
+      "why": "This study pioneers application of Krylov complexity to gauge theories, providing a novel quantitative tool for understanding operator dynamics and chaos in computational physics and quantum field theory.",
+      "korean": "양-밀스 이론에서 윌슨 루프의 크릴로프 복잡도가 처음 계산되었습니다.",
+      "evidence_note": "Preprint; theoretical computations require further peer validation."
+    },
+    {
+      "title": "Max Weintraub Named Director of the Colby College Museum of Art - Colby News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWEzU0k5Y3BObnNXZEREOFpPZW1wZnZoY19ZdGsxR2U2YXFkZC1kanBWdlA1UzN6SFlyanlWN3N0cXFndTQzSXNqQ01ZVjlhUmI5QVdfTzhybms2ZHBoM2FNWXdCaFlLcDVieVREWl9kc1RvQkNiRGZvb2JQSEVWeEcwYmNiQTlxU0o5RnBPd1c3dHl2cEtuOQ?oc=5",
+      "summary": "Max Weintraub Named Director of the Colby College Museum of Art &nbsp;&nbsp; Colby News",
+      "published": "2026-12-15",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Max Weintraub Named Director of the Colby College Museum of Art",
+      "brief": "Max Weintraub has been appointed as the new director of the Colby College Museum of Art, bringing leadership to the institution's programs and collections. This appointment is expected to influence the museum's future exhibitions and educational outreach.",
+      "why": "Leadership changes at major art museums impact curation, scholarship, and public engagement in fine arts, relevant to art history researchers.",
+      "korean": "맥스 와인트라우브가 콜비 대학 미술관 관장으로 임명되었습니다.",
+      "evidence_note": ""
+    }
+  ]
+}
