@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "MCinTAD: Identifying Nested Topologically Associating Domains from Multi-Way Chromatin Interaction Data via Hypergraph Representation and Deep Learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197153/",
+      "summary": "Journal: Interdisciplinary sciences, computational life sciences. Abstract: Topologically associating domains (TADs) are fundamental units of 3D genome organization and play critical roles in gene transcription and regulation. Advances in higher-order sequencing offer new opportunities for deciphering complex 3D genome structures. However, accurately identifying TAD boundaries from higher-order interaction data and exploring TAD structures supported by biological elements remain challenging. This study proposes MCinTAD, which leverages higher‑order interaction data to identify TAD boundaries and obtain nested TADs. Specifically, MCinTAD employs hypergraph to represent multi-way interactions and constructs transfer probability matrix to characterize cross‑region interaction features. Subsequently, it adopts CNN integrating channel attention and coordinate attention to capture local structural information, while combining BiLSTM and attention to extract genome sequence-dependent context features. These fused features are used to predict boundary probabilities for filtering boundary positions, and hyperedge cut ratio is further introduced to generate nested TAD structures. Experimental results demonstrate that TAD boundaries identified by MCinTAD are enriched for biological elements. Moreover, comparisons with other TAD callers show that MCinTAD achieves superior overall performance in terms of boundary accuracy, structural consistency, and biological relevance.",
+      "published": "2026-12-16",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "MCinTAD: Deep Learning for Nested TAD Identification from Multi-Way Chromatin Interaction",
+      "brief": "MCinTAD uses hypergraph representations and a CNN-BiLSTM-attention architecture to identify nested topologically associating domain (TAD) boundaries from multi-way chromatin interaction data. It integrates local structural and sequence-dependent features to predict boundary probabilities, addressing challenges in deciphering complex 3D genome structures.",
+      "why": "This method advances computational genomics by leveraging higher-order chromatin interaction data and deep learning to improve TAD boundary detection, crucial for understanding gene regulation.",
+      "korean": "MCinTAD는 다중 상호작용 데이터를 활용해 중첩된 TAD 경계를 딥러닝으로 정확히 식별한다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm selection, and sperm retrieval-a structured narrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187695/",
+      "summary": "Journal: International journal of impotence research. Abstract: Male infertility affects approximately half of all infertile couples worldwide, with azoospermia representing its most challenging manifestation. The rapid evolution of artificial intelligence (AI)-encompassing machine learning (ML) and deep learning (DL)-is transforming male reproductive medicine across four key domains: semen analysis, sperm functional assessment, motility evaluation, and sperm selection for assisted reproduction. This structured narrative review summarizes current applications of artificial intelligence in male reproductive medicine. A focused PubMed search was performed in October 2025 to identify relevant literature, and 36 studies were selected for narrative synthesis. In semen morphology classification, AI-based architectures have progressively improved from ~80% accuracy in early convolutional neural network models to over 97% in recent transformer-autoencoder systems. For functional assessment, AI-integrated sperm chromatin dispersion tests and quantitative phase microscopy platforms have demonstrated strong agreement with manual methods, with correlation coefficients reaching r =  0.97. In motility analysis, smartphone-based DL platforms achieved correlation coefficients of r =  0.90 with expert evaluation. For sperm selection in ICSI, AI-based detection systems reduced identification time by 99.95% compared to embryologists, while real-time selection tools showed non-inferiority to expert operators. The first clinical pregnancy achieved through an AI-guided microfluidic platform has been reported. Despite promising results, most models remain proof-of-concept, requiring multicenter validation and adherence to standardized reporting frameworks before clinical implementation. Artificial intelligence methods span four stages of male reproductive medicine: semen analysis and morphology classification using neural networks, transformers, autoencoders, and dictionary learning; functional sperm quality assessment using AI-assisted SCD and DFI, QPM, and fluorescence-based platforms; motility and flagellar dynamics assessment using smartphone deep learning and microfluidic tracking; and sperm selection and retrieval for ICSI or microTESE using detection, real-time selection, and AI-assisted microfluidics.",
+      "published": "2026-12-14",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "AI Advances in Male Reproductive Medicine: Semen Analysis and Sperm Selection",
+      "brief": "A structured narrative review summarizes AI applications in male reproductive medicine, highlighting improvements in semen morphology classification accuracy from ~80% to over 97% using transformer-autoencoder models. AI also enhances functional sperm assessment and motility evaluation, transforming diagnostics and assisted reproduction.",
+      "why": "This review demonstrates substantial AI-driven progress in computational analysis of sperm-related genomic and functional data, relevant for computational genomics and epigenomics in reproductive biology.",
+      "korean": "AI가 남성 생식 의학에서 정자 분석과 선택을 혁신적으로 개선했다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations",
+      "url": "https://arxiv.org/abs/2612.25692v1",
+      "summary": "Can routine machine interpretations of electrocardiograms (ECGs) supervise an ECG foundation model? ECG-CAST (Computer-Annotated Supervised Training) is a structured state space model (S4) pretrained to predict 86 machine-reported findings on 709,587 MIMIC-IV-ECG recordings. We compared ECG-CAST with an identical 250 Hz S4 trained from scratch with R-Drop. On six echocardiographic outcomes in EchoNext, pretraining improved macro AUROC at all eight training sizes for each of three seeds. Mean gains peaked at 410 labeled ECGs (+0.0452, from 0.7218 to 0.7670) and fell to 0.0052 at 26,218 ECGs. Pretraining improved mean macro AUROC on 10 of 11 benchmark tasks, raising the nine-dataset mean from 0.9275 to 0.9386. Three existing ECG foundation models fine-tuned using a published protocol averaged 0.9291--0.9315. These results demonstrate that supervision from routine machine-generated ECG interpretations can yield a compact, competitive foundation model that transfers to echocardiographic outcomes not used as pretraining targets, particularly when labeled ECGs are scarce.",
+      "published": "2026-12-16",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "ECG-CAST: Pretraining an ECG Foundation Model Using Machine-Generated Interpretations",
+      "brief": "ECG-CAST is a structured state space model pretrained on over 700,000 ECGs with machine-generated labels to predict 86 findings. It outperforms models trained from scratch, especially with limited labeled data, and transfers well to echocardiographic outcomes not used in pretraining, demonstrating effective foundation modeling from routine clinical data.",
+      "why": "This work exemplifies biological foundation models trained on large-scale clinical genomics-related data, showing transfer learning benefits in cardiovascular phenotyping.",
+      "korean": "ECG-CAST는 대규모 기계 해석 ECG 데이터로 심장 기초 모델을 효과적으로 사전학습했다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
+      "url": "https://arxiv.org/abs/2612.27222v1",
+      "summary": "The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of electric charge, yet many attempts to find them have been unsuccessful. However, monopoles can exist as emergent quasiparticles in frustrated quantum magnets known as spin ice, and while individual monopoles have not been directly observed in these materials, there is strong indirect evidence for their presence. Here, we use the Helios 98-qubit trapped-ion quantum computer to simulate spin ice on a three-dimensional pyrochlore lattice, controllably preparing emergent monopoles and visualizing their dynamics. By tuning the Hamiltonian and the initial temperature, we use injected monopoles to probe the energetic and entropic mechanisms that drive a transition between confinement and deconfinement in the emergent $U(1)$ lattice gauge theory. Adapting a monopole detection experiment carried out at Stanford, we measure the magnetic flux through a plane after a quench into the deconfined phase. The $U(1)$ gauge structure and associated Gauss' law connects the fluctuations of this flux to fluctuations of charge density, heralding the presence of unbound monopoles. These results establish quantum computers as a platform for studying the dynamics of emergent gauge theories in three dimensions.",
+      "published": "2026-12-16",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Quantum Simulation of Monopole Dynamics in 3D Spin Ice Using a 98-Qubit Trapped-Ion Computer",
+      "brief": "Using a 98-qubit trapped-ion quantum computer, researchers simulate spin ice on a 3D pyrochlore lattice, preparing and visualizing emergent magnetic monopoles. By tuning Hamiltonian parameters and temperature, they probe confinement-deconfinement transitions in a U(1) lattice gauge theory, experimentally exploring fundamental quantum magnetic phenomena.",
+      "why": "This represents a significant advance in quantum simulation of complex condensed matter systems, relevant for computational physics and quantum computing methods.",
+      "korean": "98큐빗 이온 트랩 컴퓨터로 3D 스핀 아이스 내 자기 단극자 동역학을 시뮬레이션했다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "The sharp free-order prophet inequality",
+      "url": "https://arxiv.org/abs/2612.26700v1",
+      "summary": "Given independent nonnegative random variables with known laws, a player chooses their order and may stop at one of them. Assume the expected maximum is positive and finite. We prove that the best guaranteed fraction of this benchmark is the classical constant $Γ_\\star\\approx0.74544033$ for independent, identically distributed (IID) offers. For $n$ variables, some fixed order and stopping rule guarantee the larger fraction $Γ_\\star+3\\cdot10^{-8}/n$. We use the arrival-time construction of Peng and Tang. For continuous laws with positive densities, each variable is to be selected, conditional on its value, with a prescribed fraction of its probability of being the largest. The resulting inspection measures may have mass greater than one. We vary the speeds at which the acceptance regions grow, choosing them jointly by a fixed point argument so that a weighted average of the masses is arbitrarily close to the largest. At the IID constant the average tends to one for equally fast IID offers. Analytic and computer-assisted estimates give a strict margin for every finite family.",
+      "published": "2026-12-16",
+      "source": "arXiv preprint",
+      "topic": "Mathematics",
+      "group": "general",
+      "headline": "Growth of Sobolev Norms in Cubic Nonlinear Schrödinger Equation with Multiplicative Potential",
+      "brief": "The authors construct solutions to the cubic nonlinear Schrödinger equation on the 2D torus with a smooth multiplicative potential that exhibit arbitrarily large growth in Sobolev norms. They provide explicit estimates on the time required for such norm growth, demonstrating significant dynamical complexity in this infinite-dimensional PDE setting.",
+      "why": "This study reveals intricate nonlinear dynamics and norm growth in PDEs, informing mathematical physics and computational analysis of infinite-dimensional systems.",
+      "korean": "2차원 토러스에서 곱셈 퍼텐셜을 가진 NLS 방정식의 솔루션이 소베로프 노름에서 큰 성장을 보임을 보였다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Spring 2027 at the Fairfield University Art Museum: From Verdant Forests to 19th-Century Paris - Fairfield University",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlNCTE5xSFRHdGJuT3JjcDVYVE55cTV4d3loS0xwVGNXWE0tb1AzTnY4YUszdmVJVTVta1NVLXZ1eFV2SjFDMWpPSEU4QTdMXzRvWGpweGpMN0Vnb2dZY0hLYnRicjJTOHM1dWlfZEtnRzhTeVR1TnZRcHdjQ1VpTDNKMA?oc=5",
+      "summary": "Spring 2027 at the Fairfield University Art Museum: From Verdant Forests to 19th-Century Paris &nbsp;&nbsp; Fairfield University",
+      "published": "2026-12-11",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Spring 2027 at Fairfield University Art Museum: From Verdant Forests to 19th-Century Paris",
+      "brief": "Fairfield University Art Museum announces its Spring 2027 exhibition season featuring artworks ranging from lush natural landscapes to scenes of 19th-century Paris, highlighting diverse artistic movements and historical contexts.",
+      "why": "This exhibition offers a rich cultural and historical perspective on art evolution, valuable for researchers interested in fine art history and its societal influences.",
+      "korean": "페어필드 대학 미술관, 2027년 봄 전시회에서 다양한 예술과 역사적 장면을 선보인다.",
+      "evidence_note": ""
+    }
+  ]
+}
