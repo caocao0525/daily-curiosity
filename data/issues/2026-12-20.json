@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "Integrated single-cell and machine-learning analyses identify a metastasis-associated stemness program and a candidate BHLHE40-SNAI1 regulatory connection in pancreatic ductal adenocarcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201374/",
+      "summary": "Journal: Frontiers in cell and developmental biology. Abstract: BACKGROUND: Stem-like tumor-cell states are associated with metastatic progression in pancreatic ductal adenocarcinoma (PDAC), but their heterogeneity, prognostic relevance, and transcriptional regulation in liver metastases remain incompletely defined. METHODS: Single-cell RNA sequencing data from 18 primary PDAC and nine liver metastasis samples were analysed using copy-number inference, stemness scoring and pathway analysis. A machine learning-derived stemness signature (MLSS) was developed in The Cancer Genome Atlas pancreatic adenocarcinoma cohort and evaluated retrospectively in four Gene Expression Omnibus datasets. BHLHE40 function was investigated using cell-based assays and an experimental hepatic colonization model. SNAI1 regulation and functional mediation were examined using RNA sequencing, chromatin immunoprecipitation-PCR, promoter-reporter assays with binding-site mutations, and reciprocal loss-of-function and rescue experiments. RESULTS: Malignant epithelial cluster 2 constituted a larger fraction of pooled tumour cells in liver metastases than in primary tumours (20.3% versus 15.0%) and exhibited higher stemness- and epithelial-mesenchymal transition-associated scores. High MLSS was associated with poorer survival and differences in immune-related expression and metabolic programs. BHLHE40 positively regulated stemness-associated marker expression and promoted invasion and migration without detectably affecting proliferation. BHLHE40 knockdown reduced hepatic metastatic burden in vivo. Mechanistically, BHLHE40 activated SNAI1 transcription through two promoter regulatory elements. SNAI1 depletion abolished BHLHE40-induced increases in invasion and migration, whereas SNAI1 re-expression restored these phenotypes in BHLHE40-depleted cells. CONCLUSION: This study links a liver-metastasis-associated stemness transcriptional state to an exploratory prognostic signature and supports a BHLHE40-SNAI1 transcriptional axis that promotes PDAC cell invasion and migration.",
+      "published": "2026-12-02",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Integrated single-cell and ML analyses reveal metastasis-associated stemness program in pancreatic cancer",
+      "brief": "This study uses single-cell RNA sequencing and machine learning to identify a stemness signature linked to metastasis in pancreatic ductal adenocarcinoma (PDAC). It uncovers a regulatory connection between BHLHE40 and SNAI1 transcription factors influencing liver metastases. Functional assays validate the role of this program in tumor progression.",
+      "why": "It advances understanding of transcriptional regulation of metastatic stem-like states in PDAC, with implications for targeting tumor heterogeneity and metastasis.",
+      "korean": "단일 세포 및 기계 학습 분석으로 췌장암 전이 관련 줄기세포 프로그램과 조절 연결 고리를 규명함.",
+      "evidence_note": ""
+    },
+    {
+      "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+      "url": "https://arxiv.org/abs/2612.29373v1",
+      "summary": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. We pretrained CARDIO on 536K echocardiograms from 15K patients without diagnostic labels or text reports and evaluated it across seven downstream tasks. CARDIO outperformed existing echocardiography foundation models pretrained on substantially larger datasets with weak supervision. On two clinically challenging diagnoses, differentiating acute myocardial infarction (AMI) from takotsubo syndrome (TTS) and detecting atrial septal defect (ASD), fine-tuning CARDIO achieved cross-validated AUROCs of 0.851 and 0.819 respectively, compared with 0.817 and 0.809 for the best existing foundation models.",
+      "published": "2026-12-17",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "CARDIO: Echocardiography foundation model via decoupled self-supervised learning of cardiac structure and motion",
+      "brief": "CARDIO is a foundation model pretrained on 536K echocardiograms using a novel self-supervised approach that separately learns spatial (structure) and temporal (motion) representations. It outperforms larger weakly supervised models on multiple downstream cardiac diagnosis tasks, including differentiating acute myocardial infarction from takotsubo syndrome and detecting atrial septal defects.",
+      "why": "It demonstrates effective self-supervised learning of complementary cardiac features from large unlabeled echocardiogram datasets, advancing AI interpretability and diagnostic accuracy in cardiac imaging.",
+      "korean": "심초음파 영상에서 구조와 운동을 분리 학습해 심장 질환 진단 성능을 높인 기초모델 개발.",
+      "evidence_note": "Preprint; clinical imaging focus but relevant for biological foundation models."
+    },
+    {
+      "title": "Logical Distillation of Transformer Encoders",
+      "url": "https://arxiv.org/abs/2612.29214v1",
+      "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree builds on the previous ones, producing LTL formulas of increasing temporal depth. Our algorithm distills a transformer encoder into an ITDT. Empirically, our algorithm recovers succinct and accurate formulas on established LTL learning benchmarks and distills interpretable rules for multiple protein sequence datasets from ESM-2-T6, an established protein language model.",
+      "published": "2026-12-17",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "Logical distillation of transformer encoders into interpretable temporal decision trees",
+      "brief": "The authors develop an algorithm to distill transformer encoder models into iterated temporal decision trees (ITDTs) that express linear temporal logic (LTL) formulas. This yields interpretable surrogate models capturing temporal reasoning, validated on LTL benchmarks and protein sequence datasets from a protein language model.",
+      "why": "It provides a method to extract human-understandable logical rules from transformer activations, enhancing interpretability of complex sequence models with temporal dependencies.",
+      "korean": "트랜스포머 인코더를 시간 논리 결정 트리로 변환해 시퀀스 모델의 해석 가능성 향상.",
+      "evidence_note": "Preprint; method applicable to protein language models relevant for computational genomics."
+    },
+    {
+      "title": "The Brooklyn Museum Announces Upcoming Exhibitions in 2027 - Brooklyn Museum",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HeS1KMDhwQmh0Skx5WXlZUGNCbElWMVRqTU0yRDAyQmpfb2x0TndyS21hX3h5d08ycWRtWENJcGJRdUVNRE80R1h4UHpwdnZkaklneUQzUDFJWkZYcHQ2dWd2YW4wN1VRQ3l4MHlDdw?oc=5",
+      "summary": "The Brooklyn Museum Announces Upcoming Exhibitions in 2027 &nbsp;&nbsp; Brooklyn Museum",
+      "published": "2026-12-19",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Brooklyn Museum Announces Upcoming Exhibitions in 2027",
+      "brief": "The Brooklyn Museum has announced its schedule of exhibitions for 2027, showcasing diverse art collections and curated shows.",
+      "why": "Highlights future directions in fine art curation and public engagement at a major art institution.",
+      "korean": "브루클린 미술관, 2027년 전시 계획 발표.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Memphis Bets Big on Art, Architecture and an Archive of Black Life - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBacXA0QlhkNnhsOGpkbGc0LUcxYVRsOHlsYkhZekttUlpRTUFFNEh3UjhwTEcySThONnZncjVuZjA0Tkp6SVRkN1ljY09ydURlVV90czFONEVqVGEyR1RCdk5DNDltWnJiVGsxWkFJQm1pS3RwVTZJOG5n?oc=5",
+      "summary": "Memphis Bets Big on Art, Architecture and an Archive of Black Life &nbsp;&nbsp; The New York Times",
+      "published": "2026-12-17",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Memphis Invests in Art, Architecture, and Black Cultural Archives",
+      "brief": "Memphis is making significant investments in art and architecture, including establishing an archive dedicated to Black life, enhancing cultural infrastructure and representation.",
+      "why": "Reflects evolving priorities in urban cultural development and preservation of African American heritage.",
+      "korean": "멤피스, 예술과 건축, 흑인 문화 기록 보존에 대규모 투자.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Quantum phase-space lithography",
+      "url": "https://arxiv.org/abs/2612.29426v1",
+      "summary": "For an electron in a strong perpendicular magnetic field, the guiding-center coordinates form a canonical pair, $[\\hat X,\\hat Y]=+i\\lB^2$: the drift plane is a phase space whose both coordinates are laboratory coordinates, and the frozen-index guiding-center mode has no frequency of its own, so a laboratory-static electrode pattern is its complete Hamiltonian. We develop this fact into a quantitative design method, quantum phase-space lithography: a constructive transfer function mapping gate voltages to projected guiding-center Hamiltonians through the electrostatic standoff kernel and the Landau form factor. There is no rotating frame, no resonant drive, and no rotating-wave approximation anywhere. Jointly programmed static magnetic and electric field profiles supply input and output on one exactly solvable theory backbone. The method's first target is the quantum Hall plateau transition, whose critical theory has stayed unsettled through thirty-five years. No experiment separates the interactions, disorder correlations, and dephasing, because every sample is many-electron and no material retunes its own disorder. Drawn disorder removes all three: a one-electron experiment has no interactions by construction; a drawn random landscape resamples at a thousand realizations per chip. The second program is a drawn lattice realizing the Hofstadter problem with flux per cell set by pitch and field. The same write chain realizes the hardware-encoded Gottesman--Kitaev--Preskill lattice. Every opening measurement runs without guiding-center phase coherence, which is the one number no existing measurement determines. The coherence time at lithographic standoffs has a calculable Johnson floor, an unmeasured surface channel, and a self-hosted measurement that is the program's opening experiment.",
+      "published": "2026-12-17",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Quantum Phase-Space Lithography: Designing Quantum Hall Plateau Transitions",
+      "brief": "This work develops a quantitative design method called quantum phase-space lithography, mapping static electrode patterns to guiding-center Hamiltonians of electrons in strong magnetic fields. It enables precise control of quantum Hall plateau transitions without rotating frames or approximations, addressing a longstanding unsettled critical theory.",
+      "why": "Provides a novel exact theoretical framework for engineering quantum Hall systems, advancing quantum condensed matter physics and device design.",
+      "korean": "강자기장 전자 위상 공간 리소그래피로 양자 홀 전이 설계하는 새로운 방법론 제시.",
+      "evidence_note": "Preprint in physics; foundational for quantum condensed matter."
+    }
+  ]
+}
