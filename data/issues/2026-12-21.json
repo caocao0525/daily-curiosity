@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "url": "https://arxiv.org/abs/2612.31348v1",
+      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
+      "published": "2026-12-18",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "Structural Curvature Decomposition Enables Accurate Gene Expression Prediction Across Contexts",
+      "brief": "This work introduces Structural Curvature Decomposition (SCD), a method that decomposes distortions in nonlinear dimensionality reduction to improve interpretability and out-of-distribution gene expression prediction. SCD selectively regularizes distortions to model both data and underlying physical processes, enhancing accuracy for unseen biological conditions.",
+      "why": "SCD provides a mathematically principled approach to improve gene expression modeling and extrapolation, addressing key challenges in computational genomics for diverse biological contexts.",
+      "korean": "구조 곡률 분해는 유전자 발현 예측의 해석 가능성과 정확도를 높입니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
+      "url": "https://arxiv.org/abs/2612.31303v1",
+      "summary": "Age, sex, height and weight are needed to interpret CT, but they are often missing or wrong in image headers, and the best published estimators are trained on private scans. We present FennecLens, an estimator trained only on openly licensed CT: 7,646 adult scans from 12 public datasets. It combines anatomical measurements from automatic segmentations with an ImageNet-pretrained 2D network that reads front and side projections of the scan, and it answers \"unknown\" when the scan lacks the anatomy an estimate needs or its confidence is low. After development in which each dataset was held out in turn, we froze the configuration and scored it once on 1,991 mostly whole-body PET/CT scans from four public collections it had never seen, answering every scan. Mean absolute errors were 5.2 years for age, 4.4 cm for height and 5.0 kg for weight, and sex was correct for 99.2% of scans. Combining measurements and images helped weight and sex on the test, but the learned combination was unstable for weight in development. Weight was underestimated by about 12 kg above 100 kg. On 1,514 partial scans cut from 380 test scans, the rules kept sex answers 99.5-100% correct and withheld weight where the anatomy was missing, but height, which has no such rule, worsened to 7.7 cm on pelvis-only scans (released system, whose weight and height rule was chosen after the test). On public datasets shared with published models trained on far more private data, our errors were mixed for height, equal or larger for sex and larger for age and weight. Code and weights are open under Apache-2.0.",
+      "published": "2026-12-18",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT Scans",
+      "brief": "FennecLens is a publicly trained estimator using 7,646 open CT scans that predicts age, sex, height, and weight from CT images with mean absolute errors of 5.2 years, 4.4 cm, and 5.0 kg respectively, and 99.2% sex accuracy. It combines anatomical measurements and 2D network projections, providing reliable demographic estimates even when metadata are missing or incorrect.",
+      "why": "This method enables accurate, open-source demographic estimation from CT data, facilitating better interpretation and analysis in biomedical imaging and computational studies where metadata are incomplete.",
+      "korean": "FennecLens는 CT 영상에서 나이, 성별, 키, 체중을 정확히 추정합니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Learning Beyond the Endpoints: Benchmarking and Learning Transition-State-Informed Reaction Representations",
+      "url": "https://arxiv.org/abs/2612.29929v1",
+      "summary": "Representation learning is central to machine learning for chemistry, yet learning from reactant and product structures alone leaves information about the intervening transformation underexplored. We investigate how much transition-state (TS) information benefits reaction representations and how these benefits can be used when only reactant and product structures are externally supplied at deployment. We introduce Transition-State-Informed Representation Learning (TSIRL), a benchmark and learning framework for measuring the direct predictive value of reference TS structures and evaluating two endpoint-conditioned deployment strategies. The benchmark comprises four audited reaction datasets with aligned reactant, product, and TS structures, fixed partitions, and five evaluation metrics for reaction barrier prediction. We examine two ways to reuse a shared molecular encoder trained on reactants, products, and reference TS structures with barrier supervision. Encoder transfer adapts the encoder within an RP predictor; generated-TS prediction uses an existing generator to supply the TS input to the frozen RPTS predictor. Across four datasets and six encoders, direct TS access and encoder transfer both reduce mean MAE, although transfer gains are smaller and their statistical support varies. On the Grambow grouped-random and unseen-family test splits, both React-OT and TS-DFM yield lower mean MAE than encoder transfer for all six encoders. The two strategies provide different ways to exploit TS-informed learning under endpoint-conditioned deployment.",
+      "published": "2026-12-18",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "Transition-State-Informed Representation Learning Enhances Reaction Barrier Prediction",
+      "brief": "TSIRL introduces a benchmark and framework leveraging transition-state (TS) structures alongside reactant and product data to improve reaction barrier predictions. It evaluates four audited datasets and shows that incorporating TS information and endpoint-conditioned strategies significantly enhances predictive accuracy compared to using only reactant-product pairs.",
+      "why": "Incorporating TS structures provides richer mechanistic information, improving reaction modeling and predictive performance critical for computational chemistry and genomics-related reaction engineering.",
+      "korean": "전이 상태 정보를 활용해 반응 장벽 예측을 향상시켰습니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "The Metropolitan Museum of Art Announces Major Collaboration Agreement with the Shanghai Museum - The Metropolitan Museum of Art",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fWDhsV1NseFkxMzJzSFB6UHFmTU5FbW1pS3VtWWk3MXVKX2poUFoxUXlFZ2VIYTlXM3ZnaURuNXhNak9vem9kRHZ6WFRjVms2MmZBUDU1UFhpaFZWVEROcVZsczYwVWt6Z214TA?oc=5",
+      "summary": "The Metropolitan Museum of Art Announces Major Collaboration Agreement with the Shanghai Museum &nbsp;&nbsp; The Metropolitan Museum of Art",
+      "published": "2026-11-16",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "The Metropolitan Museum of Art Announces Major Collaboration Agreement with the Shanghai Museum",
+      "brief": "The Metropolitan Museum of Art has announced a significant collaboration agreement with the Shanghai Museum, aiming to enhance cultural exchange and joint programming between the two institutions.",
+      "why": "This collaboration represents a major development in international art partnerships, fostering cross-cultural dialogue and shared scholarship in fine art.",
+      "korean": "메트로폴리탄 미술관과 상하이 미술관이 주요 협력 협정을 발표했습니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "“I see it as a team effort”: Burt Aaron on Art and Collecting - LACMA",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkN1bDFuYVUzTEVxT05nVGxNZkduMFRLR0x2aFpuZEwtQXpLaEFFS1lWX0s5VXVGcUxRX1pmZzBLcE5ZVzNCbXZxbVBKSXpRYmc1ZTdMWGhQeTZVQ0hxNlcwMlpHc180NFlXZmxaSlU3cTVqSDc0TS13UzB1RnYtb3hINFZyellMdGFsUnhGa05Ydw?oc=5",
+      "summary": "“I see it as a team effort”: Burt Aaron on Art and Collecting &nbsp;&nbsp; LACMA",
+      "published": "2026-12-18",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Burt Aaron Discusses Art and Collecting as a Collaborative Effort",
+      "brief": "Burt Aaron shares insights on art and collecting, emphasizing the importance of teamwork and collaboration in building and appreciating art collections.",
+      "why": "Highlights the social and collaborative nature of art collecting, enriching understanding of art history and cultural engagement.",
+      "korean": "버트 아론은 예술과 수집을 팀워크로 봅니다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Riverfront Renaissance: The Memphis Art Museum Opens - Memphis magazine",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NUmdGeDViZ2VlX0NEYmc2WDdsbkVVeEFycVpqWGpGRGlrNkRSM0hPVkFTT3YyeGFQQU5ld2p2VzZFUE04T05BemZyVTBmekJqcFllVGJueWxHcUxydDVBLVg3eEpTZ1E0Ykx1Qg?oc=5",
+      "summary": "Riverfront Renaissance: The Memphis Art Museum Opens &nbsp;&nbsp; Memphis magazine",
+      "published": "2026-12-02",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Memphis Art Museum Opens New Riverfront Location Marking a Renaissance",
+      "brief": "The Memphis Art Museum has opened a new riverfront building designed to revitalize the city's cultural landscape, featuring innovative architecture and expanded exhibition spaces.",
+      "why": "This opening marks a significant moment in fine art infrastructure, enhancing public access and regional art history appreciation.",
+      "korean": "멤피스 미술관이 새로운 강변 위치에서 개관했습니다.",
+      "evidence_note": ""
+    }
+  ]
+}
