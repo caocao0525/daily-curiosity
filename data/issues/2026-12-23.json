@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228885/",
+      "summary": "Journal: Nature genetics. Abstract: Transcription mediated by mammalian RNA polymerase II has been extensively characterized, but the DNA sequence determinants of transcription initiation remain poorly understood. Here we trained and interpreted ProCapNet, a lightweight neural network that models base-resolution PRO-cap profiles of nascent transcription from local DNA sequence. ProCapNet distinguishes motifs that primarily position transcription start sites from those that more strongly contribute to initiation levels, reveals cryptic initiator elements embedded within some transcription factor motifs and identifies predictive motifs in most transcribed regulatory elements. Promoters and enhancers share an initiation motif repertoire but differ in motif density, diversity and strength. In silico motif perturbations reveal cooperative and competitive motif interactions that redistribute initiation among nearby transcription start sites. Models trained on steady-state RAMPAGE expression profiles recover the sequence-encoded initiation component of the signal. Across cell lines, local sequence encodes a largely shared initiation code, suggesting that cell-type-specific transcription involves broader regulatory context including chromatin state.",
+      "published": "2026-12-22",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Deep learning reveals cis-regulatory syntax of transcription initiation",
+      "brief": "ProCapNet, a lightweight neural network, models base-resolution nascent transcription initiation profiles from local DNA sequences. It distinguishes motifs positioning transcription start sites from those affecting initiation levels, identifies cryptic initiator elements within transcription factor motifs, and reveals motif interactions redistributing initiation among nearby sites. Promoters and enhancers share motif repertoires but differ in motif density and strength.",
+      "why": "This work advances understanding of DNA sequence determinants of transcription initiation, providing interpretable deep learning models that dissect cis-regulatory syntax, relevant for computational genomics and regulatory element modeling.",
+      "korean": "딥러닝으로 전사 개시의 DNA 조절 문법을 해석함.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "url": "https://arxiv.org/abs/2611.40569v2",
+      "summary": "Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measurements are often modeled through pointwise regression or numerical tokenization, limiting structured probabilistic inference. We introduce Probabilistic Output-Space Multimodal Alignment (POMA), a framework that unifies categorical MLM and mean squared error as special cases of a generalized masked likelihood objective over native observation spaces. By retaining predictive distributions, POMA connects heterogeneous pretrained foundation models through unit-invariant, reference-centered likelihood ratios. The statistical structure of these distributions naturally enables correlation-aware scoring, analytical conditioning, and Bayesian evidence propagation across biological candidates, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Extensive evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate the versatility of this framework. POMA thus establishes native predictive distributions as a reusable interface for multimodal probabilistic reasoning and uncertainty-aware biological discovery.",
+      "published": "2026-11-30",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "brief": "POMA unifies masked language modeling and regression as a generalized masked likelihood objective over native biological observation spaces, retaining predictive distributions. This enables correlation-aware scoring, Bayesian evidence propagation, and supports concurrent prediction and property-conditioned generation. Evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate its broad applicability.",
+      "why": "POMA provides a principled probabilistic framework connecting heterogeneous pretrained biological foundation models, enhancing structured inference and integration across modalities, crucial for computational genomics and biological ML.",
+      "korean": "생물학적 기초 모델들의 확률적 다중모달 정렬을 제안함.",
+      "evidence_note": "Preprint; results need peer review."
+    },
+    {
+      "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
+      "url": "https://arxiv.org/abs/2612.36282v1",
+      "summary": "Machine learning approaches to oligonucleotide design typically predict activity from predefined molecular representations, leaving much of the biological context of the RNA target outside the representation-learning problem. We introduce OligoBench, a framework for benchmarking whether general-purpose foundation models can autonomously discover biologically informative features for oligonucleotide design. Rather than predicting activity directly, models receive an oligonucleotide and its complete target transcript, without the binding site or activity label, and return executable feature functions evaluated through fixed downstream predictors. Across four activity datasets spanning antisense oligonucleotides (ASOs) and siRNAs, foundation models from multiple model families consistently improve over oligonucleotide-only baselines. The models recover relevant target context, construct distinct representations, and produce clear differences in predictive gains across model families and datasets. OligoBench provides a reusable benchmarking framework for comparing biological feature-discovery capabilities across foundation models and for extending evaluation to new model generations, RNA-targeting modalities, datasets, and prediction endpoints. Fully reproducible code for running the experiments, and for evaluating any new model in the same harness, is available at https://github.com/CollageBio/OligoBench.",
+      "published": "2026-12-22",
+      "source": "arXiv preprint",
+      "topic": "AI / ML Methods",
+      "group": "research",
+      "headline": "OligoBench benchmarks foundation models for biological feature discovery in oligonucleotide design",
+      "brief": "OligoBench evaluates foundation models' ability to autonomously discover biologically informative features for oligonucleotide design by providing models with oligonucleotides and full target transcripts without binding site or activity labels. Models improve predictive performance over oligonucleotide-only baselines, recover relevant target context, and produce distinct representations across ASO and siRNA datasets.",
+      "why": "This framework assesses foundation models' capacity to learn biologically relevant features from complex sequence context, advancing computational genomics in oligonucleotide therapeutics design.",
+      "korean": "기초 모델들이 올리고뉴클레오타이드 설계에 필요한 생물학적 특징을 발견하는 능력을 평가함.",
+      "evidence_note": "Preprint; further validation needed."
+    },
+    {
+      "title": "African Art Marketplace, Saturday, December 5, 2026, 11am - 5pm EST - Smithsonian Event - Smithsonian",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3k2SjhYUjJad3J2SklsT3loUVRJckRNOEQxMHVNRm5HcUxhdHVxWnhmbFBYdUxLYTdXek1zdDE1Z3hLOElRci16NTk0bFl0U0tTNDg2TWVxM1pITkRmUWd2b0tNWUtFeVhFbHh2dml4M0RhVHpNT1UwV25vbUpkMXRFN21fdw?oc=5",
+      "summary": "African Art Marketplace, Saturday, December 5, 2026, 11am - 5pm EST - Smithsonian Event &nbsp;&nbsp; Smithsonian",
+      "published": "2026-11-24",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "African Art Marketplace event at Smithsonian on December 5, 2026",
+      "brief": "The Smithsonian hosts an African Art Marketplace event on December 5, 2026, from 11am to 5pm EST, showcasing African art and providing a platform for artists and collectors.",
+      "why": "Highlights ongoing cultural engagement and promotion of African art within a major institution, relevant for fine art researchers interested in contemporary art markets and cultural heritage.",
+      "korean": "스미스소니언에서 아프리카 미술 시장 행사가 개최됨.",
+      "evidence_note": ""
+    },
+    {
+      "title": "An Architectural Masterpiece on America’s Most Beautiful Campus - USD to Build New Fine Art Museum - University of San Diego",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PTkx1X0tQZmFLUWowTG1pTGJyMXpKRjVfUjZGbkFiUlB4b2E0ajZqcC02MkFUVWlnbXJ6TmJsZWRKbzAtSHNXZncwZHBOT3liQkE1MA?oc=5",
+      "summary": "An Architectural Masterpiece on America’s Most Beautiful Campus - USD to Build New Fine Art Museum &nbsp;&nbsp; University of San Diego",
+      "published": "2026-12-17",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "University of San Diego to build new fine art museum, an architectural masterpiece",
+      "brief": "The University of San Diego announces plans to construct a new fine art museum on its campus, emphasizing architectural excellence and enhanced exhibition space for art collections.",
+      "why": "Represents significant investment in fine art infrastructure, reflecting trends in museum design and art curation, important for art history and museum studies.",
+      "korean": "샌디에이고 대학이 새로운 미술관 건립 계획을 발표함.",
+      "evidence_note": ""
+    },
+    {
+      "title": "A new name, new location and new focus for Tennessee’s oldest art museum - The Art Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkFWQTFSSmxrSUtEZFRwTGxkb2tBRER0c1lhVzFzbmZvcFY0a2RNSWpFODloUV9sYmlHUUwwUU5hd0xkdnduaERYVThkLTY4MzU5Ny1GM0JGNHhWWkRxNGdRRXFkblNBcGRtY0FXRnRLdElCeTEwd0M5OTdKYjRCR3dR?oc=5",
+      "summary": "A new name, new location and new focus for Tennessee’s oldest art museum &nbsp;&nbsp; The Art Newspaper",
+      "published": "2026-12-03",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Tennessee’s oldest art museum undergoes renaming, relocation, and refocus",
+      "brief": "Tennessee’s oldest art museum announces a new name, a move to a new location, and a strategic refocus of its mission and exhibitions to better serve the community and contemporary art discourse.",
+      "why": "Illustrates institutional evolution in art museums, relevant for understanding museum management, audience engagement, and art historical narratives.",
+      "korean": "테네시 주의 오래된 미술관이 새 이름과 장소, 새로운 방향을 발표함.",
+      "evidence_note": ""
+    }
+  ]
+}
