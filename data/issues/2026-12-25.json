@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "title": "Endogenous negative controls resolve missing-control bias in human atlases",
+      "url": "https://arxiv.org/abs/2612.40173v1",
+      "summary": "Translating human single-cell atlases into clinical medicine faces a pervasive paradox: most patient biopsies lack matched local healthy controls. Ethical barriers to biopsy, post-mortem biobank divergence and field cancerization in tumour-adjacent normal tissue force reliance on external atlases or foundation models that confound disease biology with cohort and processing shifts. Across six organs (>2,000 donors), external referencing produces up to 64.6% biological-null false discoveries, reverses up to 39.1% of microglial disease directions across reference swaps and leaves 100-million-cell foundation models 1.92-2.46-fold more sensitive to cohort shifts than to Alzheimer's biology. Here we introduce Evidence-Constrained Neural Reference Learning (ENRL), using co-sampled non-target cell types per biopsy as internal negative controls to remove cohort shifts under four operating rules with calibrated 95% confidence bounds. Across five organs, ENRL cuts null false positives 3.8-4.4-fold and narrows confidence bounds 43.7%, reduces spurious cross-disorder convergence across 1,228 brain donors with proteomic confirmation (odds ratio 3.01), flags cross-organ single-cell versus single-nucleus capture artefacts without retraining (11.4-fold enrichment) and exposes macrophage-enriched immune-checkpoint inversion in lung cancer. By recasting co-sampled bystander cell types as endogenous negative controls, this work shifts reference-based genomics from heuristic batch correction to principled inference.",
+      "published": "2026-12-24",
+      "source": "arXiv preprint",
+      "topic": "Biological Foundation Models",
+      "group": "research",
+      "headline": "Endogenous negative controls resolve missing-control bias in human single-cell atlases",
+      "brief": "Human single-cell atlases often lack matched local healthy controls due to ethical and practical constraints, causing confounding cohort and processing shifts that lead to false discoveries. The authors introduce Evidence-Constrained Neural Reference Learning (ENRL), which uses co-sampled non-target cell types within each biopsy as internal negative controls to remove cohort shifts with calibrated confidence. ENRL reduces false positives by 3.8-4.4-fold and improves sensitivity to biological signals across multiple organs and large datasets.",
+      "why": "This method provides a rigorous approach to correct cohort biases in large-scale single-cell data, enabling more reliable biological insights and foundation model training in computational genomics.",
+      "korean": "내부 음성 대조군을 활용해 단일 세포 데이터의 편향을 효과적으로 제거하는 방법을 제시했다.",
+      "evidence_note": "Preprint; results await peer review and experimental validation."
+    },
+    {
+      "title": "Bioinformatics-driven biomarker discovery in colorectal cancer: from computational candidates to clinical evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217996/",
+      "summary": "Journal: Biochimica et biophysica acta. Reviews on cancer. Abstract: Colorectal cancer (CRC) remains a leading cause of cancer-related death, yet only a few biomarkers (RAS, BRAF, MSI/dMMR and CEA) guide routine care, and they capture a small part of the molecular heterogeneity of the disease. Bioinformatic analysis of transcriptomic, genomic, epigenomic, single-cell, spatial and liquid-biopsy data has generated thousands of candidate biomarkers, but very few have progressed beyond computational prediction. This review addresses how reliable computationally discovered biomarkers are in CRC and what evidence is required before clinical use, with a focus on the discovery and validation stages of biomarker development. The molecular landscape of CRC and the clinically established biomarkers provide the biological and clinical framework, and a four-level evidence scale separates computational candidates, experimentally supported biomarkers, independently validated biomarkers and clinically established, guideline-recommended biomarkers. Computational strategies are examined with emphasis on CRC-specific applications, including MSI/dMMR and consensus molecular subtype analysis, single-cell and spatial omics, artificial intelligence, circulating tumor DNA (ctDNA) and minimal residual disease (MRD) pipelines, and stool-based methylation and microbiome profiling, together with the methodological pitfalls that most often undermine biomarker studies: batch effects, tumor-purity confounding, data leakage and the absence of external validation. Recent randomized ctDNA-guided trials (DYNAMIC-III and ALTAIR) did not meet their primary endpoints, and the blood-based screening tests now approved detect advanced adenomas far less often than stool tests, which shows that the level of evidence, not the novelty of an assay, should guide translation. Most gene panels derived from public datasets remain hypothesis-generating, whereas the biomarkers in clinical use originated from hypothesis-driven profiling, locked assays and prospective evaluation. Prospective multicenter validation, standardized liquid-biopsy workflows, patient-level single-cell and spatial analysis, and transparent reporting are the main priorities for translation.",
+      "published": "2026-12-20",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "Bioinformatics-driven biomarker discovery in colorectal cancer: from computational candidates to clinical evidence",
+      "brief": "This review discusses the landscape of computationally discovered biomarkers in colorectal cancer (CRC), highlighting the gap between thousands of bioinformatically predicted candidates and few clinically validated markers. It proposes a four-level evidence scale from computational candidates to guideline-recommended biomarkers and examines computational strategies emphasizing transcriptomic, genomic, epigenomic, single-cell, spatial, and liquid biopsy data integration. The review outlines requirements for validation and clinical translation.",
+      "why": "It clarifies the standards and challenges for translating computational biomarker discoveries into clinical practice, guiding future computational genomics efforts in oncology.",
+      "korean": "대장암에서 컴퓨터로 발견된 바이오마커를 임상적 근거와 연결하는 체계적 검토를 제공한다.",
+      "evidence_note": "Review article synthesizing existing literature."
+    },
+    {
+      "title": "CRISPR Technologies in Acute Myeloid Leukemia: Molecular Detection, Functional Genomics, Therapeutic Applications, and AI Integration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190106/",
+      "summary": "Journal: Pharmacogenomics and personalized medicine. Abstract: Acute myeloid leukemia (AML) is a genetically and clinically heterogeneous malignancy whose clonal architecture complicates diagnosis, monitoring of measurable residual disease (MRD), and treatment. The clustered regularly interspaced short palindromic repeats (CRISPR)-associated (Cas) system, an adaptive immune mechanism that protects bacteria and archaea against mobile genetic elements such as bacteriophages, has been repurposed for molecular diagnostics and genome editing. In AML, CRISPR-based tools are now applied in four areas: (i) molecular diagnostics, (ii) screening and disease modeling, (iii) gene-editing therapeutics and engineered cellular immunotherapies, and (iv) artificial intelligence (AI)-assisted guide design and treatment-response prediction. In this review, we compare CRISPR-based assays with conventional platforms and critically appraise the evidence supporting these applications. CRISPR-based assays can offer speed, simplicity, and multiplexing, but depend on predefined targets and have been evaluated mainly in small cohorts. Functional genomic screens and CRISPR-engineered models have mapped leukemogenic dependencies and mechanisms of treatment resistance, predominantly in cell lines. Therapeutic evidence remains largely preclinical, with limited data from registered clinical trials. Preliminary clinical data suggest the feasibility of CD33-deleted hematopoietic stem and progenitor cells (HSPCs) for allogeneic hematopoietic cell transplantation, but clinical benefit and long-term safety remain unproven. Key challenges for CRISPR-based technologies in AML include potential false-negative MRD results when tracked mutations are lost through clonal evolution, as with other assays that track predefined mutations, and off-target effects associated with gene editing. Integrating machine learning with CRISPR systems may help optimize their components and predict unintended effects. Overall, CRISPR-based diagnostics currently complement rather than replace conventional methods, whereas therapeutic gene editing remains investigational and requires prospective validation.",
+      "published": "2026-12-10",
+      "source": "PubMed citation",
+      "topic": "Genomics & Epigenomics",
+      "group": "research",
+      "headline": "CRISPR technologies in acute myeloid leukemia: molecular detection, functional genomics, therapeutics, and AI integration",
+      "brief": "This review covers CRISPR-based applications in acute myeloid leukemia (AML), including molecular diagnostics, disease modeling, gene-editing therapies, and AI-assisted guide design. It compares CRISPR assays with conventional platforms, noting advantages in speed and multiplexing but dependence on predefined targets. The integration of AI improves guide RNA design and treatment response prediction, highlighting CRISPR's expanding role in AML research and personalized medicine.",
+      "why": "The article highlights how CRISPR and AI methods advance functional genomics and therapeutic strategies in a genetically complex cancer, relevant for computational genomics and precision oncology.",
+      "korean": "AML에서 CRISPR와 AI를 활용한 진단, 기능유전체학, 치료법 개발 현황을 종합했다.",
+      "evidence_note": "Review article; clinical efficacy of some CRISPR applications remains under evaluation."
+    },
+    {
+      "title": "Art of Manga - The Broad",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQZE5xMTdUaDAzb0xNSldSbHkwblpKTUN4czFZSVhyS3FiQkdxTXpDNWw3ZW9sNzM1N0RrcGNqUkhJeWRyUXZLZjRaaTFiVWUzb2FMOEhlMlJodFI1ZzFJQzl3QVhhVDJFRmc?oc=5",
+      "summary": "Art of Manga &nbsp;&nbsp; The Broad",
+      "published": "2026-12-24",
+      "source": "News headline / RSS snippet",
+      "topic": "Art & Art History",
+      "group": "general",
+      "headline": "Art of Manga - The Broad",
+      "brief": "An exhibition or feature titled 'Art of Manga' at The Broad museum, highlighting the artistic and cultural significance of manga as a fine art form.",
+      "why": "Provides insight into the intersection of popular culture and fine art, reflecting evolving art historical narratives.",
+      "korean": "브로드 미술관에서 만화 예술을 주제로 한 전시를 소개한다.",
+      "evidence_note": ""
+    },
+    {
+      "title": "Quantum optics with native excitations of a quantum magnet",
+      "url": "https://arxiv.org/abs/2612.41438v1",
+      "summary": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we show that a linear Zeeman-ramp protocol produces linear superpositions of outgoing Majorana modes propagating to the right and left. These modes represent clean excitations that are minimally entangled with the Majorana sea, namely, they do not leave behind additional particle--hole excitations. The long-range coherence and entanglement of these modes can enable nonclassical quantum-optical probes of spin dynamics. We determine driving protocols suitable for probing long-range entanglement and correlations of spin observables, and illustrate them with the quantum Ising spin chain at criticality.",
+      "published": "2026-12-24",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Quantum optics with native excitations of a quantum magnet",
+      "brief": "The authors construct a source of propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. They show that a linear Zeeman-ramp produces superpositions of Majorana modes that propagate coherently and are minimally entangled with the background. These excitations enable nonclassical quantum-optical probes of spin dynamics, with protocols designed to reveal long-range entanglement and correlations.",
+      "why": "This work bridges quantum optics and condensed matter physics by engineering clean, controllable excitations in quantum magnets, advancing experimental probes of correlated quantum matter.",
+      "korean": "양자 임계 스핀 사슬에서 순수한 광학적 양자 상태를 생성하는 방법을 제시했다.",
+      "evidence_note": "Preprint; experimental realization pending."
+    },
+    {
+      "title": "Quantum theory from correlations",
+      "url": "https://arxiv.org/abs/2612.41279v1",
+      "summary": "Quantum mechanics describes nature through an abstract mathematical formalism, yet experiments record only the statistics of their outcomes. Do these statistics force the formalism, or could a different theory reproduce them? Here we show that the correlations of a single experiment can certify that a theory contains quantum mechanics. We work in a finite-dimensional framework in which a theory allows any deterministic operation it can approximate to arbitrary accuracy. We also assume information causality, under which the information a receiver can gain about independent random bits, summed over all possible requests, cannot exceed the number of bits sent. If such a theory reproduces the quantum predictions for one network experiment exactly, with seven laboratories and eight independent sources, then it contains systems that behave like quantum bits: alone and in any number, their states, measurements and transformations are precisely those of quantum mechanics. The certification is device-independent: these systems are built from the tested devices, about whose inner workings nothing is assumed. The theory then reproduces every correlation that quantum mechanics predicts for finite-dimensional systems.",
+      "published": "2026-12-24",
+      "source": "arXiv preprint",
+      "topic": "Physics",
+      "group": "general",
+      "headline": "Quantum theory from correlations",
+      "brief": "The authors prove that if a theory reproduces quantum predictions for a specific seven-laboratory network experiment exactly, then it must contain quantum bits with states, measurements, and transformations identical to quantum mechanics. This device-independent certification relies on assumptions of finite dimension and information causality, showing that quantum correlations uniquely determine quantum theory within this framework.",
+      "why": "This result provides a foundational characterization of quantum theory from observed correlations alone, a major advance in the understanding of quantum mechanics' uniqueness.",
+      "korean": "양자 상관관계만으로 양자 이론의 고유성을 입증하는 이론적 성과를 제시했다.",
+      "evidence_note": "Preprint; foundational and theoretical."
+    }
+  ]
+}
